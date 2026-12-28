@@ -1,0 +1,7 @@
+.venv/
+.hf/
+.env*
+__pycache__/
+pilot*/
+results*/
+corpus/
