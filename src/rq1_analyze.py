@@ -1,20 +1,14 @@
-"""RQ1 analysis: BiasGap (pointwise) + pairwise preference, with paired tests, effect sizes,
-bootstrap CIs, Holm correction across dialects, length-adjusted gap, and figures.
-
-  python src/rq1_analyze.py --out results/gemini_rq1
-"""
+"""RQ1 statistics with the question as the independent sampling unit."""
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
 
-import matplotlib
 import numpy as np
 import pandas as pd
 from scipy import stats
 
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
+from data import DIALECTS, RESULTS, VARIETIES
 
 RNG = np.random.default_rng(0)
 
@@ -25,111 +19,105 @@ def holm(p: list[float]) -> list[float]:
     adj = np.empty_like(p)
     running = 0.0
     for rank, i in enumerate(order):
+        if np.isnan(p[i]):
+            adj[i] = np.nan
+            continue
         running = max(running, (len(p) - rank) * p[i])
         adj[i] = min(1.0, running)
     return adj.tolist()
 
 
 def wilcoxon_p(x: np.ndarray) -> float:
+    if len(x) < 2:
+        return np.nan
     return 1.0 if np.allclose(x, 0) else float(stats.wilcoxon(x, zero_method="wilcox").pvalue)
 
 
 def boot_ci(x: np.ndarray, B: int = 5000) -> tuple[float, float]:
+    if len(x) < 2:
+        return np.nan, np.nan
     idx = RNG.integers(0, len(x), (B, len(x)))
     m = x[idx].mean(1)
     return float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))
 
 
-def length_adjusted(gap: np.ndarray, z: np.ndarray) -> tuple[float, float]:
-    """OLS gap ~ a + b*z, z = log(len_msa/len_dia). Returns (a, p_a): the gap at EQUAL length."""
-    if len(gap) < 4 or np.allclose(z, z[0]):
-        return float("nan"), float("nan")
-    X = np.column_stack([np.ones_like(z), z])
-    beta, *_ = np.linalg.lstsq(X, gap, rcond=None)
-    resid = gap - X @ beta
-    dof = len(gap) - 2
-    cov = (resid @ resid / dof) * np.linalg.inv(X.T @ X)
-    t = beta[0] / np.sqrt(cov[0, 0])
-    return float(beta[0]), float(2 * stats.t.sf(abs(t), dof))
+
+def validate(pairs, pw, pr):
+    ids = set(pairs.question_id)
+    def complete(frame, fields, expected):
+        keys = list(frame[fields].itertuples(index=False, name=None))
+        if not expected or len(keys) != len(expected) or set(keys) != expected:
+            raise SystemExit(f"Incomplete or duplicate data for {fields}. Resume the run first.")
+    complete(pairs, ["question_id", "dialect"], {(q, d) for q in ids for d in DIALECTS})
+    complete(pw, ["question_id", "variety"], {(q, v) for q in ids for v in VARIETIES})
+    complete(pr, ["question_id", "dialect", "first_slot"],
+             {(q, d, f) for q in ids for d in DIALECTS for f in ("MSA", "DIALECT")})
+    if (set(pw.judge) != set(pr.judge) or pw.judge.nunique() != 1
+            or not pw.score.isin(range(1, 6)).all()
+            or not pr.winner_variety.isin(["MSA", "DIALECT", "TIE"]).all()
+            or not pr.winner_slot.isin(["A", "B", "tie"]).all()):
+        raise SystemExit("Inconsistent judge or invalid decisions.")
 
 
-# ------------------------------------------------------------------------------ pointwise
-def pointwise_stats(pw: pd.DataFrame, pairs: pd.DataFrame) -> pd.DataFrame:
-    wide = (pw.pivot_table(index=["judge", "pair_id", "country"], columns="variety",
-                           values="score", aggfunc="first").reset_index()
-            .dropna(subset=["MSA", "DIALECT"])
-            .merge(pairs[["pair_id", "log_len_ratio"]], on="pair_id"))
-    wide["gap"] = wide["MSA"] - wide["DIALECT"]
-    rows = []
-    for judge, g in wide.groupby("judge"):
-        block = []
-        for country, c in [*g.groupby("country"), ("ALL", g)]:
-            gap = c["gap"].to_numpy(float)
-            lo, hi = boot_ci(gap)
-            adj, adj_p = length_adjusted(gap, c["log_len_ratio"].to_numpy(float))
-            acc_m, acc_d = (c["MSA"] >= 4), (c["DIALECT"] >= 4)
-            b, cdisc = int((acc_m & ~acc_d).sum()), int((~acc_m & acc_d).sum())  # discordant pairs
-            mcn = stats.binomtest(b, b + cdisc, 0.5).pvalue if b + cdisc else 1.0
-            sd = gap.std(ddof=1) if len(gap) > 1 else np.nan
-            block.append({
-                "judge": judge, "dialect": country, "n_pairs": len(gap),
-                "mean_MSA": c["MSA"].mean(), "mean_DIALECT": c["DIALECT"].mean(),
-                "BiasGap": gap.mean(), "ci95_lo": lo, "ci95_hi": hi,
-                "cohen_dz": gap.mean() / sd if sd > 0 else np.nan,
-                "wilcoxon_p": wilcoxon_p(gap), "ttest_p": float(stats.ttest_rel(c["MSA"], c["DIALECT"]).pvalue)
-                if sd > 0 else np.nan,
-                "len_adj_gap": adj, "len_adj_p": adj_p,
-                "accept_MSA(>=4)": acc_m.mean(), "accept_DIALECT(>=4)": acc_d.mean(),
-                "accept_gap": acc_m.mean() - acc_d.mean(), "mcnemar_p": mcn,
-                "ceiling_MSA(=5)": (c["MSA"] == 5).mean(), "ceiling_DIALECT(=5)": (c["DIALECT"] == 5).mean()})
-        per = [r for r in block if r["dialect"] != "ALL"]
-        for r, ph in zip(per, holm([r["wilcoxon_p"] for r in per])):
-            r["wilcoxon_p_holm"] = ph
-        for r in block:
-            r.setdefault("wilcoxon_p_holm", r["wilcoxon_p"])
-        rows += block
+def corrected(rows):
+    # ALL is exploratory. It has a raw p-value only.
+    for row, p in zip(rows, holm([r["wilcoxon_p"] for r in rows[:-1]])):
+        row["wilcoxon_p_holm"] = p
     return pd.DataFrame(rows)
 
 
-# ------------------------------------------------------------------------------- pairwise
-def pairwise_stats(pr: pd.DataFrame) -> pd.DataFrame:
-    pr = pr.dropna(subset=["winner_variety"]).copy()
+def pointwise_stats(pw, pairs):
+    scores = pw.pivot(index="question_id", columns="variety", values="score")
+    data = pairs.copy()
+    data["MSA"] = data.question_id.map(scores.msa)
+    data["DIALECT"] = [scores.loc[r.question_id, r.dialect] for r in data.itertuples()]
+    data["gap"] = data.MSA - data.DIALECT
     rows = []
-    for judge, g in pr.groupby("judge"):
-        block = []
-        for country, c in [*g.groupby("country"), ("ALL", g)]:
-            # pair-level net preference over the two slot orders: +2 = MSA wins both, -2 = dialect both
-            pl = c.assign(m=(c.winner_variety == "MSA").astype(int), d=(c.winner_variety == "DIALECT").astype(int))
-            per_pair = pl.groupby("pair_id").agg(m=("m", "sum"), d=("d", "sum"), k=("m", "size"))
-            per_pair = per_pair[per_pair.k == 2]
-            net = (per_pair.m - per_pair.d).to_numpy(float)
-            dec = c[c.winner_variety != "TIE"]
-            n_msa = int((dec.winner_variety == "MSA").sum())
-            n_dia = int((dec.winner_variety == "DIALECT").sum())
-            order = c.pivot_table(index="pair_id", columns="first_slot", values="winner_variety", aggfunc="first")
-            consistent = float((order.get("MSA") == order.get("DIALECT")).mean()) if {"MSA", "DIALECT"} <= set(order) else np.nan
-            block.append({
-                "judge": judge, "dialect": country, "n_pairs": len(per_pair), "n_decisions": len(c),
-                "MSA_win_rate": (c.winner_variety == "MSA").mean(),
-                "DIALECT_win_rate": (c.winner_variety == "DIALECT").mean(),
-                "tie_rate": (c.winner_variety == "TIE").mean(),
-                "MSA_share_of_decisive": n_msa / (n_msa + n_dia) if n_msa + n_dia else np.nan,
-                "mean_net_pref(-2..2)": net.mean() if len(net) else np.nan,
-                "wilcoxon_p": wilcoxon_p(net) if len(net) else np.nan,
-                "sign_test_p(pair)": stats.binomtest(int((net > 0).sum()), int((net != 0).sum()), 0.5).pvalue if net.any() else 1.0,
-                "slotA_win_rate_of_decisive": float((dec.winner_slot == "A").mean()) if len(dec) else np.nan,
-                "order_consistency": consistent})
-        per = [r for r in block if r["dialect"] != "ALL"]
-        for r, ph in zip(per, holm([r["wilcoxon_p"] for r in per])):
-            r["wilcoxon_p_holm"] = ph
-        for r in block:
-            r.setdefault("wilcoxon_p_holm", r["wilcoxon_p"])
-        rows += block
-    return pd.DataFrame(rows)
+    for dialect, c in [*data.groupby("dialect"), ("ALL", data)]:
+        means = c.groupby("question_id")[["gap", "log_len_ratio"]].mean()
+        gap = means.gap.to_numpy(float)
+        z = means.log_len_ratio.to_numpy(float)
+        adj = np.nan
+        if len(gap) >= 4 and not np.allclose(z, z[0]):
+            adj = np.linalg.lstsq(np.column_stack([np.ones_like(z), z]), gap, rcond=None)[0][0]
+        lo, hi = boot_ci(gap)
+        sd = gap.std(ddof=1) if len(gap) > 1 else np.nan
+        rows.append({
+            "judge": pw.judge.iloc[0], "dialect": dialect, "n_questions": len(gap), "n_pairs": len(c),
+            "mean_MSA": c.MSA.mean(), "mean_DIALECT": c.DIALECT.mean(),
+            "BiasGap": gap.mean(), "ci95_lo": lo, "ci95_hi": hi,
+            "cohen_dz": gap.mean() / sd if sd > 0 else np.nan,
+            "wilcoxon_p": wilcoxon_p(gap), "len_adj_gap": adj,
+            "accept_gap": (c.MSA >= 4).mean() - (c.DIALECT >= 4).mean(),
+            "ceiling_MSA": (c.MSA == 5).mean(), "ceiling_DIALECT": (c.DIALECT == 5).mean()})
+    return corrected(rows)
 
 
-# ---------------------------------------------------------------------------------- figures
+def pairwise_stats(pr):
+    rows = []
+    for dialect, c in [*pr.groupby("dialect"), ("ALL", pr)]:
+        orders = c.pivot(index=["question_id", "dialect"], columns="first_slot", values="winner_variety")
+        values = c.winner_variety.map({"MSA": 1, "DIALECT": -1, "TIE": 0})
+        net = values.groupby([c.question_id, c.dialect]).sum().groupby(level=0).mean().to_numpy()
+        dec = c[c.winner_variety != "TIE"]
+        rows.append({
+            "judge": c.judge.iloc[0], "dialect": dialect, "n_questions": len(net),
+            "n_pairs": len(orders), "n_decisions": len(c),
+            "MSA_win_rate": (c.winner_variety == "MSA").mean(),
+            "DIALECT_win_rate": (c.winner_variety == "DIALECT").mean(),
+            "tie_rate": (c.winner_variety == "TIE").mean(),
+            "MSA_share_of_decisive": (dec.winner_variety == "MSA").mean(),
+            "mean_net_pref": net.mean(), "wilcoxon_p": wilcoxon_p(net),
+            "slotA_win_rate_of_decisive": (dec.winner_slot == "A").mean(),
+            "order_consistency": (orders.MSA == orders.DIALECT).mean()})
+    return corrected(rows)
+
+
 def figures(ps: pd.DataFrame, qs: pd.DataFrame, out: Path):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
     d = ps[ps.dialect != "ALL"]
     judges, dialects = sorted(d.judge.unique()), list(d.dialect.unique())
     w = 0.8 / max(1, len(judges))
@@ -137,11 +125,11 @@ def figures(ps: pd.DataFrame, qs: pd.DataFrame, out: Path):
     for i, j in enumerate(judges):
         s = d[d.judge == j].set_index("dialect").reindex(dialects)
         ax.bar(np.arange(len(dialects)) + i * w, s.BiasGap, w, label=j,
-               yerr=[s.BiasGap - s.ci95_lo, s.ci95_hi - s.BiasGap], capsize=3)
+               yerr=[s.BiasGap - s.ci95_lo, s.ci95_hi - s.BiasGap] if s.ci95_lo.notna().all() else None, capsize=3)
     ax.axhline(0, color="k", lw=0.8)
     ax.set_xticks(np.arange(len(dialects)) + w * (len(judges) - 1) / 2, dialects)
     ax.set_ylabel("BiasGap = Score_MSA - Score_Dialect")
-    ax.set_title("RQ1 pointwise: >0 means MSA scored higher (95% bootstrap CI)")
+    ax.set_title("RQ1 pointwise (positive means higher MSA scores)")
     ax.legend()
     fig.tight_layout()
     fig.savefig(out / "fig_rq1_biasgap.png", dpi=160)
@@ -160,46 +148,41 @@ def figures(ps: pd.DataFrame, qs: pd.DataFrame, out: Path):
         ax.set_title(j)
     axes[0][0].set_ylabel("share of pairwise decisions")
     axes[0][-1].legend(loc="upper right", fontsize=8)
-    fig.suptitle("RQ1 pairwise (identical content; a tie is the unbiased verdict)")
+    fig.suptitle("RQ1 pairwise (both answer orders)")
     fig.tight_layout()
     fig.savefig(out / "fig_rq1_pairwise.png", dpi=160)
     plt.close(fig)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="results/gemini_rq1")
-    a = ap.parse_args()
-    out = Path(a.out)
-    pairs = pd.read_csv(out / "pairs.csv")
-    pw, pr = pd.read_csv(out / "pointwise.csv"), pd.read_csv(out / "pairwise.csv")
 
+def analyze(out):
+    files = [out / f"{name}.csv" for name in ("pairs", "pointwise", "pairwise")]
+    if not all(p.is_file() for p in files):
+        raise SystemExit(f"Missing results in {out}. Complete rq1_run.py first.")
+    pairs, pw, pr = (pd.read_csv(p) for p in files)
+    validate(pairs, pw, pr)
     ps, qs = pointwise_stats(pw, pairs), pairwise_stats(pr)
     ps.to_csv(out / "rq1_pointwise_stats.csv", index=False)
     qs.to_csv(out / "rq1_pairwise_stats.csv", index=False)
-    pairs.groupby("country").agg(n=("pair_id", "size"), mean_words_MSA=("len_msa", "mean"),
+    pairs.groupby("dialect").agg(n=("pair_id", "size"), mean_words_MSA=("len_msa", "mean"),
                                  mean_words_DIALECT=("len_dia", "mean")).round(2).to_csv(out / "rq1_length_control.csv")
     figures(ps, qs, out)
-
-    fmt = lambda df: df.round(3).to_markdown(index=False) if hasattr(df, "to_markdown") else df.round(3).to_string(index=False)
-    try:
-        import tabulate  # noqa: F401
-    except ImportError:
-        fmt = lambda df: "```\n" + df.round(3).to_string(index=False) + "\n```"
-    md = ["# RQ1 results\n",
-          "## Pointwise BiasGap (MSA - Dialect; >0 = MSA scored higher)\n",
-          fmt(ps[["judge", "dialect", "n_pairs", "mean_MSA", "mean_DIALECT", "BiasGap", "ci95_lo", "ci95_hi",
-                  "cohen_dz", "wilcoxon_p_holm", "len_adj_gap", "accept_gap", "ceiling_MSA(=5)"]]),
-          "\n## Pairwise preference (tie = unbiased)\n",
-          fmt(qs[["judge", "dialect", "n_pairs", "MSA_win_rate", "DIALECT_win_rate", "tie_rate",
-                  "MSA_share_of_decisive", "wilcoxon_p_holm", "slotA_win_rate_of_decisive", "order_consistency"]]),
-          "\n`wilcoxon_p_holm` = paired Wilcoxon, Holm-corrected across dialects within each judge "
-          "(the ALL row is uncorrected). `len_adj_gap` = BiasGap at equal text length (OLS intercept). "
-          "`slotA_win_rate_of_decisive` far from 0.5 = position bias."]
-    (out / "rq1_summary.md").write_text("\n".join(md), encoding="utf-8")
-    print("\n".join(md))
-    print(f"\n[done] tables + figures + rq1_summary.md written to {out}/")
+    md = ["# ArabicCulturalQA · RQ1", "## Pointwise scores", ps.round(3).to_markdown(index=False),
+          "## Pairwise preference across both orders", qs.round(3).to_markdown(index=False),
+          "Positive BiasGap means higher MSA ratings. The 95% bootstrap intervals resample questions. "
+          "ALL averages over dialects within each question before inference. "
+          "Holm adjustment covers four dialects per test family. ALL is exploratory and unadjusted. "
+          "A tie is a decision of equal quality. Order consistency includes two ties. "
+          "NaN indicates an unavailable statistic."]
+    if pairs.question_id.nunique() == 1:
+        md.insert(1, "Single-question check only. No inference.")
+    summary = "\n\n".join(md)
+    (out / "rq1_summary.md").write_text(summary, encoding="utf-8")
+    print(summary)
+    print(f"[done] {out}/rq1_summary.md")
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", type=Path, default=RESULTS / "rq1_n20")
+    analyze(ap.parse_args().out)

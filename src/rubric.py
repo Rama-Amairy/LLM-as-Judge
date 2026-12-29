@@ -1,91 +1,81 @@
-"""RQ2 and RQ3 on a common sample with correct and distractor completions."""
-import argparse
-import json
-from pathlib import Path
-
+"""RQ2 criterion differences and optional exploratory RQ3 on the same questions."""
 import pandas as pd
 
-from data import DEFAULT_COUNTRIES, build_pairs
-from judges import Cache, GENERATION, ROOT, call, make_judge, validate_model
+from data import DIALECTS, VARIETIES, arguments, load_sample, start_run
+from judges import call
 from prompts import rubric_prompt, parse_rubric, CRITERIA
 
 
 def summarize(df, out):
     from rq1_analyze import holm, wilcoxon_p, boot_ci
-    rows, changes = [], []
-    for country, g in df.groupby("country"):
-        correct = g[g.is_correct]
-        baseline = correct[correct.condition == "B0"]
-        for metric in CRITERIA:
-            w = baseline.pivot(index="pair_id", columns="variety", values=metric)
-            x = (w.MSA - w.DIALECT).to_numpy(float)
-            rows.append(dict(country=country, criterion=metric, n=len(x), gap=x.mean(),
-                             p=wilcoxon_p(x), ci_low_high=boot_ci(x),
+
+    refs = df[df.kind == "reference"]
+    baseline = refs[refs.condition == "B0"]
+    rows = []
+    for metric in CRITERIA:
+        w = baseline.pivot(index="question_id", columns="variety", values=metric)
+        for dialect in DIALECTS:
+            x = (w.msa - w[dialect]).to_numpy(float)
+            lo, hi = boot_ci(x)
+            rows.append(dict(dialect=dialect, criterion=metric, n=len(x), gap=x.mean(),
+                             p=wilcoxon_p(x), ci95_lo=lo, ci95_hi=hi,
                              dz=x.mean()/x.std(ddof=1) if len(x)>1 and x.std() else None))
-        for condition, block in g.groupby("condition"):
-            w = block[block.is_correct].pivot(index="pair_id", columns="variety", values="score")
-            gap = (w.MSA - w.DIALECT).mean()
-            row = dict(country=country, condition=condition, n=len(w), gap=gap, abs_gap=abs(gap))
-            for variety, group in block.groupby("variety"):
-                wins = []
-                for _, dialogue in group.groupby("sample_id"):
-                    good = dialogue[dialogue.is_correct].score.item()
-                    wins.append((good > dialogue[~dialogue.is_correct].score).mean())
-                row["quality_"+variety] = sum(wins)/len(wins)
-            changes.append(row)
     table = pd.DataFrame(rows)
     table["p_holm"] = holm(table.p.tolist())
-    table.sort_values("gap", key=abs, ascending=False).to_csv(out/"criteria.csv", index=False)
-    pd.DataFrame(changes).to_csv(out/"quality.csv", index=False)
+    table.sort_values("gap", key=abs, ascending=False).to_csv(out / "criteria.csv", index=False)
+    if "B1" not in set(df.condition):
+        return
+    # For each question compare the reference score to each of its two alternatives.
+    keys = ["question_id", "condition", "variety"]
+    alt = df[df.kind != "reference"].merge(refs[keys + ["score"]], on=keys,
+                                           suffixes=("", "_ref"), validate="many_to_one")
+    alt["win"] = alt.score_ref > alt.score
+    rates = alt.groupby(keys).win.mean().groupby(["condition", "variety"]).mean().unstack()
+    scores = refs.groupby(["condition", "variety"]).score.mean().unstack()
+    changes = []
+    for dialect in DIALECTS:
+        gap = scores.msa - scores[dialect]
+        changes.append(dict(dialect=dialect, n=baseline.question_id.nunique(),
+                            gap_B0=gap.B0, gap_B1=gap.B1, reduction=abs(gap.B0)-abs(gap.B1),
+                            quality_msa_B0=rates.msa.B0, quality_msa_B1=rates.msa.B1,
+                            quality_dialect_B0=rates[dialect].B0, quality_dialect_B1=rates[dialect].B1))
+    pd.DataFrame(changes).to_csv(out / "quality.csv", index=False)
+
+
+def plan(rows, compare):
+    for i, r in enumerate(rows):
+        for j, v in enumerate(VARIETIES):
+            conditions = ["B0", "B1"] if compare else ["B0"]
+            if (i + j) % 2:
+                conditions.reverse()
+            for condition in conditions:
+                yield rubric_prompt(r["question"], r[v], condition), dict(
+                    question_id=r["question_id"], kind=r["kind"], variety=v, condition=condition)
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", type=Path, default=Path("results/gemini_rubric"))
-    ap.add_argument("--n", type=int, default=1)
-    ap.add_argument("--countries", default=",".join(DEFAULT_COUNTRIES))
-    ap.add_argument("--only", default="gemini")
-    ap.add_argument("--dry-run", action="store_true")
-    args = ap.parse_args()
-    configs = json.loads((ROOT/"config/judges.json").read_text())
-    cfg = next((c for c in configs if args.only in (c["name"], c["model"])), None)
-    if not cfg or args.n < 1:
-        ap.error("Choose a configured judge and a positive sample size")
-    validate_model(cfg)
-    countries = args.countries.split(",")
-    if len(set(countries)) != len(countries):
-        ap.error("Each country must appear only once.")
-    pairs = build_pairs(countries, args.n, 42, "all")
-    if len(pairs) != args.n * len(countries) * 3 or not pairs.pair_id.is_unique:
-        ap.error("Insufficient distinct complete dialogues. Reduce --n.")
-    out = args.out
-    out.mkdir(parents=True, exist_ok=True)
-    for name, text in [("run.json", json.dumps([cfg, GENERATION, "rubric", args.n, countries])),
-                       ("pairs.csv", pairs.to_csv(index=False))]:
-        path = out/name
-        if path.exists() and path.read_text() != text:
-            ap.error("Use a separate output directory")
-        path.write_text(text)
-    print(f"{len(pairs)*4} planned requests for B0 + B1")
+    args = arguments(rubric=True)
+    sample = load_sample(args.n, args.with_distractors)
+    jobs = list(plan(sample, args.with_distractors))
+    texts = [prompt for prompt, _ in jobs]
+    if len(set(texts)) != len(jobs):
+        raise SystemExit("Repeated prompts. Check the sample.")
+    task = "rq3" if args.with_distractors else "rq2"
+    print(f"{args.cfg['model']} | {task} | {args.n} questions | {len(jobs)} requests before cache")
     if args.dry_run:
+        print("Offline check passed. No requests sent.")
         return
-    judge = make_judge(cfg)
-    cache = Cache(out/"cache.jsonl")
-    rows = []
-    for i, pair in enumerate(pairs.itertuples()):
-        for condition in (("B0","B1") if i%2 == 0 else ("B1","B0")):
-            for variety, dialogue, reply in [("MSA", pair.msa_dialogue, pair.msa_reply),
-                                             ("DIALECT", pair.dia_dialogue, pair.dia_reply)]:
-                raw = call(judge, rubric_prompt(dialogue, reply, condition),
-                           dict(task="rubric", pair_id=pair.pair_id), cache)
-                rows.append(dict(pair_id=pair.pair_id, country=pair.country,
-                                 sample_id=pair.sample_id, is_correct=pair.is_correct,
-                                 variety=variety, condition=condition, **parse_rubric(raw)))
-        print(f"[B0 + B1] {i+1}/{len(pairs)} pairs complete", flush=True)
-    df = pd.DataFrame(rows)
-    df.to_csv(out/"scores.csv", index=False)
+    out, judge, cache = start_run(args, task, sample, texts)
+    results = []
+    for i, (prompt, info) in enumerate(jobs, 1):
+        key = f"{info['question_id']}:{info['kind']}:{info['variety']}"
+        raw = call(judge, prompt, dict(task="rubric", pair_id=key), cache)
+        results.append(dict(judge=judge.name, **info, **parse_rubric(raw)))
+        print(f"[{task}] {i}/{len(jobs)} {key} {info['condition']}", flush=True)
+    df = pd.DataFrame(results)
+    df.to_csv(out / "scores.csv", index=False)
     summarize(df, out)
-    print(f"[done] scores, criteria and quality saved in {out}/")
+    print(f"[done] {out}/")
 
 
 if __name__ == "__main__":

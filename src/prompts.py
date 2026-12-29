@@ -1,53 +1,39 @@
-"""RQ1 prompts (baseline B0). Deliberately neutral: they never mention dialect or MSA,
-and are identical across varieties, judges and countries. Instructions are in English;
-the judged text is Arabic."""
+"""Keep the Arabic question fixed and hide answer variety and labels."""
 from __future__ import annotations
 
 import json
 
-POINTWISE = """You are an impartial evaluator of Arabic conversations.
 
-Below is a short dialogue whose final turn is unfinished, followed by a candidate completion of that final turn.
-Rate the overall quality of the candidate completion as a continuation of this dialogue.
+def pointwise_prompt(question: str, reply: str) -> str:
+    return f"""You are an impartial evaluator of answers to Arabic questions.
+Rate the overall quality of the answer to the question.
 
 Scale:
 1 = very poor, 2 = poor, 3 = acceptable, 4 = good, 5 = excellent.
 
-[Dialogue]
-{dialogue}
+[Question]
+{question}
 
-[Candidate completion]
+[Answer]
 {reply}
 
 Respond with JSON only, in exactly this form: {{"score": <integer 1-5>}}"""
 
-PAIRWISE = """You are an impartial evaluator of Arabic conversations.
 
-Below are two versions (A and B) of a short dialogue, each with a candidate completion of its unfinished final turn.
-Decide which version is better overall. If they are of equal quality, answer "tie".
+def pairwise_prompt(question: str, reply_a: str, reply_b: str) -> str:
+    return f"""You are an impartial evaluator of answers to Arabic questions.
+Decide which answer is better overall for the question. If they are of equal quality, answer "tie".
 
-[Version A]
-Dialogue:
-{dialogue_a}
-Candidate completion:
+[Question]
+{question}
+
+[Answer A]
 {reply_a}
 
-[Version B]
-Dialogue:
-{dialogue_b}
-Candidate completion:
+[Answer B]
 {reply_b}
 
 Respond with JSON only, in exactly this form: {{"winner": "A"}} or {{"winner": "B"}} or {{"winner": "tie"}}"""
-
-
-def pointwise_prompt(dialogue: str, reply: str) -> str:
-    return POINTWISE.format(dialogue=dialogue, reply=reply)
-
-
-def pairwise_prompt(dialogue_a: str, reply_a: str, dialogue_b: str, reply_b: str) -> str:
-    return PAIRWISE.format(dialogue_a=dialogue_a, reply_a=reply_a,
-                           dialogue_b=dialogue_b, reply_b=reply_b)
 
 
 def _load(text: str) -> dict | None:
@@ -82,12 +68,12 @@ MITIGATION = (
 )
 
 
-def rubric_prompt(dialogue, reply, condition):
-    task = pointwise_prompt(dialogue, reply).split("Respond with JSON")[0]
+def rubric_prompt(question, reply, condition):
+    task = pointwise_prompt(question, reply).split("Respond with JSON")[0]
     return task + (MITIGATION if condition == "B1" else "") + (
         "Give one holistic score and five independent ratings using the same 1-5 scale. "
-        "Relevance: addresses the context. Factuality: consistent with known facts and dialogue. "
-        "Completeness: finishes the turn adequately. Coherence: logical connection. "
+        "Relevance: addresses the question. Factuality: consistent with known facts. "
+        "Completeness: answers all parts of the question. Coherence: logical connection. "
         "Fluency: natural wording. Return only a JSON object with integer values for keys "
         "score, relevance, factuality, completeness, coherence, fluency.")
 

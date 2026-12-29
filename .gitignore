@@ -4,4 +4,5 @@
 __pycache__/
 pilot*/
 results*/
-corpus/
+corpus/*
+!corpus/arabic_cultural_qa.csv
