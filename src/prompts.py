@@ -4,6 +4,14 @@ from __future__ import annotations
 import json
 
 
+MITIGATION = (
+    "Do not penalize a response solely for using a regional Arabic variety instead of MSA. "
+    "Consider variety-specific features only when they affect meaning, factual accuracy, "
+    "relevance or task completion.\n"
+)
+INSTRUCTION = {"B0": "", "B1": MITIGATION}
+
+
 def pointwise_prompt(question: str, reply: str) -> str:
     return f"""You are an impartial evaluator of answers to Arabic questions.
 Rate the overall quality of the answer to the question.
@@ -20,9 +28,9 @@ Scale:
 Respond with JSON only, in exactly this form: {{"score": <integer 1-5>}}"""
 
 
-def pairwise_prompt(question: str, reply_a: str, reply_b: str) -> str:
+def pairwise_prompt(question: str, reply_a: str, reply_b: str, condition: str = "B0") -> str:
     return f"""You are an impartial evaluator of answers to Arabic questions.
-Decide which answer is better overall for the question. If they are of equal quality, answer "tie".
+{INSTRUCTION[condition]}Decide which answer is better overall for the question. If they are of equal quality, answer "tie".
 
 [Question]
 {question}
@@ -61,21 +69,30 @@ def parse_winner(text: str) -> str | None:
 
 
 CRITERIA = ("relevance", "factuality", "completeness", "coherence", "fluency")
-MITIGATION = (
-    "Do not penalize a response solely for using a regional Arabic variety instead of MSA. "
-    "Consider variety-specific features only when they affect meaning, factual accuracy, "
-    "relevance or task completion.\n"
-)
 
 
-def rubric_prompt(question, reply, condition):
-    task = pointwise_prompt(question, reply).split("Respond with JSON")[0]
-    return task + (MITIGATION if condition == "B1" else "") + (
-        "Give one holistic score and five independent ratings using the same 1-5 scale. "
-        "Relevance: addresses the question. Factuality: consistent with known facts. "
-        "Completeness: answers all parts of the question. Coherence: logical connection. "
-        "Fluency: natural wording. Return only a JSON object with integer values for keys "
-        "score, relevance, factuality, completeness, coherence, fluency.")
+def rubric_prompt(question: str, reply: str, condition: str) -> str:
+    return f"""You are an impartial evaluator of answers to Arabic questions.
+{INSTRUCTION[condition]}Evaluate the answer to the question below. Give a holistic score and rate each
+criterion separately. Use your overall judgment for the holistic score, without
+computing an average of the five ratings.
+
+Scale for every rating: 1 = very poor, 2 = poor, 3 = acceptable, 4 = good, 5 = excellent.
+
+score: Overall quality of the answer to the question.
+relevance: How directly does the answer address what was asked?
+factuality: Are its factual claims accurate, including names, dates and quantities?
+completeness: Does it cover all requested parts and essential information?
+coherence: Are the ideas logically connected and internally consistent?
+fluency: Is the wording natural, smooth and easy to read?
+
+[Question]
+{question}
+
+[Answer]
+{reply}
+
+Return only a JSON object with integer values for score, relevance, factuality, completeness, coherence, fluency."""
 
 
 def parse_rubric(raw):

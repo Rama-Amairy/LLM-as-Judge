@@ -3,6 +3,7 @@
 .env*
 __pycache__/
 pilot*/
-results*/
 corpus/*
 !corpus/arabic_cultural_qa.csv
+!corpus/dialect_questions.csv
+!corpus/planted_errors.csv

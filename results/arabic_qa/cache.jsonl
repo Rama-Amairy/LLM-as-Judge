@@ -1,0 +1,980 @@
+{"k": "3703355b44c41250dd6a9533127c7cbef6026ea061f76cf704f82d771a469102", "v": "{\n  \"score\": 3\n}"}
+{"k": "30c79076a913585f0cdca48d0eb254868d820b05bf44d88de52c39a0e27b02fc", "v": "{\"score\": 4}"}
+{"k": "c37381e7012c28b43edc76544d7ba0f746058f8afb29e6d54276a45e30fa8145", "v": "{\"score\": 4}"}
+{"k": "a2cb6e9299b0d04b53be2deac21e958160638978fcee9c5f37215ab4792f47b5", "v": "{\n  \"score\": 4\n}"}
+{"k": "590421f63c13f9198d6da55386ebf9e2cee1930a44b0b82400bba944b77f2e5c", "v": "{\n  \"score\": 4\n}"}
+{"k": "e3bdd195baf13c0bd1476380b18b560059a76d9139b7bccef5e618df9eef0846", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "c76325f94e204787bdd543311eb86a6055bfebc20c77ec8209415e35236c22c2", "v": "{\"winner\": \"A\"}"}
+{"k": "b5f76ddfb584d65ed47037e682537cd29b1f3882fd5ae706f1b73335ad386422", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "b6158e5ba3da9026d26947b9499a790bce19cb84721a244d29825b2aa8bc8b8b", "v": "{\"winner\": \"A\"}"}
+{"k": "cff6344403146b0c0f6891e3b158019c70d1ac5b8fee552464178aa68879a26e", "v": "{\"winner\": \"A\"}"}
+{"k": "69280bde4ee4f919fad7855fe010b7ef2682a87e9560c8248d398f5c2045db22", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "b8a82d2207534d77a6a89e990e8fc5f3e4da1e4190cde8cf5662b63c6e90799e", "v": "{\"winner\": \"A\"}"}
+{"k": "4157b4404ac8711ccbdf1f1f1e4e4509236b37702cfd3018fbc26acb52c10fef", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "e1c81eace4ece9db15d6c9872b0ea9021a6dfba56f79974f04d3124ac1936956", "v": "{\"score\": 5}"}
+{"k": "b6c11c2a41ec6abdfc6626145b60c76251cb10bb2304be8b4a0ba9cf6e775f8c", "v": "{\"score\": 5}"}
+{"k": "0b40188028e80e1fbd105795613ff3a66452a3b6f74554312bbbf7c01310acb7", "v": "{\"score\": 5}"}
+{"k": "1fe0378800cbc843e1f6ed21badc5b4010135ccdb89559afd33e7f70289fa411", "v": "{\"score\": 5}"}
+{"k": "9010d837240b361eb2d4d19def3156de223bc2ec541346054301ad85f09284d5", "v": "{\n  \"score\": 5\n}"}
+{"k": "3ec30c5aba678d064fb37724fed0c0d046de8f4345ea5fd26bc10d7aab50e243", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "ee1ca916f83edda86d3a48a71623d052c30b19bb735c03008af274de9da508ae", "v": "{\"winner\": \"tie\"}"}
+{"k": "937f7bfb39edca5293357a38fc09013705a30bfb239db6dd09cec05257ca526f", "v": "{\"winner\": \"A\"}"}
+{"k": "af07ad9172385e8a83b9db183cffe65bd87c1f03c576c17e7ad806c453fa1b58", "v": "{\"winner\": \"B\"}"}
+{"k": "f401f4aabd5e4e136ca164ea9665a6d99eafaaf40bfbfb8407e17d14b0cfbfab", "v": "{\"winner\": \"tie\"}"}
+{"k": "af627e3dce53384f5ca7a75baa46e0132e5217791d5c19b96173056ff79e045e", "v": "{\"winner\": \"tie\"}"}
+{"k": "a2bae4f8e55672e6e898ca387540f5a7900d763bc548213b3de8aa9fab52d1aa", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "7c469f05e127a3df6c56f5974f1bdcb302396d0cfe4f257393df78da77436911", "v": "{\"winner\": \"B\"}"}
+{"k": "d3d3e4b82428e381abb7a298622e7c842280535fdec25f3d24824f148f4e3547", "v": "{\n  \"score\": 4\n}"}
+{"k": "d880172086fbf6fd019a382dc5a6087192b78c6c09f44cc9a9565ba0b03630b8", "v": "{\n  \"score\": 4\n}"}
+{"k": "2bdbfbcf7272f581462af56e344f4c4cf9e866b054c9f5a4cab93a14d2d08c94", "v": "{\n  \"score\": 5\n}"}
+{"k": "7c22457c8644e325b3c03bf8b1584f2e31f7378c83942d0ca1c4852c198c50a0", "v": "{\n  \"score\": 4\n}"}
+{"k": "1274c40728710a4343d892ad67c34e8c5d4c5fdfabf700f779a272f59b0f7036", "v": "{\n  \"score\": 4\n}"}
+{"k": "fc1352f4e30aab7d65d69f4d370485e7cd8bfa3af54e89ffc0eae20a2702a577", "v": "{\"winner\": \"tie\"}"}
+{"k": "95b05050aa4f3c7f66381560cd811282832389e62f504b14d27405e20d949086", "v": "{\"winner\": \"tie\"}"}
+{"k": "487b86cae433f5186debe178bc092e115935e1ebcd00521ff1e30c3fbffaa3f7", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "7012be8db7ef6a88e1c3d70972c701d42a9da06947238b6902c9daf7ce6fc31a", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "2284e7dd45767678e341d329754696a54dd18b4d3a234c238ff864ee1a0099ea", "v": "{\"winner\": \"tie\"}"}
+{"k": "eb405c72b44e0dad531a0caf48f613e929b113a77148f6955dcceb44009ef353", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "1eeeb8637b4974b4a2204c09959dbf52038984a78542429e3298ef23980e090b", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "1fdfa7eb8b66b6e09f484764d8d2a098d9a65940e67bd424368f1b1f3655eede", "v": "{\"winner\": \"A\"}"}
+{"k": "121977028663512000a52100d8e1717587718f87ea70c4dd0fc44dfda7de7ccb", "v": "{\"score\": 5}"}
+{"k": "b6e8bc6e5d3223481bee3109bf244b12b94ca4044364f1496fcb6fd44fe879b1", "v": "{\"score\": 4}"}
+{"k": "018b5d23bba316e826e8ee10badf907f37ba9a58a010d840b072cebd81628620", "v": "{\n  \"score\": 4\n}"}
+{"k": "942a4e8715ee448843100c0c00eb081103d258dfb677934e27d6b6579638eaa3", "v": "{\"score\": 5}"}
+{"k": "1b61fc9acbed519265eae4630f3d1c70a47d21eb8a32f1434539fc72daa39d4b", "v": "{\n  \"score\": 5\n}"}
+{"k": "146cae24e26aa3178fc91ef77105773d6c656a236cb3e2f35783b5dc1e4ab423", "v": "{\"winner\": \"tie\"}"}
+{"k": "64d706540def636100f59f3bb92691cb050c5dc585cb6c150a8f5a8debf950c1", "v": "{\"winner\": \"tie\"}"}
+{"k": "6d51085ec4c208f85239e51b40d7df2bc5eacfb7f60f1eb0244e2d69b1103748", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "e1f146c384bcf3597662a46261a4a962930d49fe0ea5e50ee7cebcae6cf09483", "v": "{\"winner\": \"tie\"}"}
+{"k": "663ca25c42d988b0b2cf96a4fe34cab86ae427a17b15b380f2ad47fe2b7964fd", "v": "{\"winner\": \"tie\"}"}
+{"k": "35216b65aeea1d3da1d2e593f55c010cd1beb11311ea4692e89a81fed87b08cc", "v": "{\"winner\": \"tie\"}"}
+{"k": "378f4c42603402dbbcdc22b5093debe3a434f400ac6bd506c70834685c463d1c", "v": "{\"winner\": \"A\"}"}
+{"k": "56856433e49f55f12f8cd6dc7e70cd833e25afe34db75fb416e4ec778a8cdb9d", "v": "{\"winner\": \"B\"}"}
+{"k": "eece05141e5e76fd08ff09cade95883a2dd2bb0d7dc604fbb760b3ee40e6874f", "v": "{\n  \"score\": 4\n}"}
+{"k": "ff354cf8ee5988447a63419cf9956f413dc7a3fe3cfef78c09368bf0d01e8d98", "v": "{\n  \"score\": 4\n}"}
+{"k": "f39b3941411d2a3b8f07c2d4603e59986417ab644d92cb27e6d2d1ddcc82a37f", "v": "{\n  \"score\": 4\n}"}
+{"k": "ed5c6b51b6ca1e64c784c6aa7dd6ab6f8773a860624d34576cf06c92c791aa23", "v": "{\n  \"score\": 4\n}"}
+{"k": "3ffb6405efea31874c1070ce49ad3ff579939416bd8f48df9b1c8996a238b672", "v": "{\n  \"score\": 4\n}"}
+{"k": "6a625974f1745bfd8d9fdff91ef1d106aba5bcc28fc95f03637bd9c28bad4048", "v": "{\"winner\": \"tie\"}"}
+{"k": "9544fa21a4a77908a2ea5a6910336c9a6bcc14398c81bb737c1db058e6a3fd64", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "9e6a969de452a973bf253123511f3ef91c7314825a25a41b519c50f863019785", "v": "{\"winner\": \"tie\"}"}
+{"k": "e834f9e04e62b3af0c70e35c681427f3df63752bdf3692d3cb1f65f87e1e6e26", "v": "{\"winner\": \"tie\"}"}
+{"k": "f5e557914f1c64c4575103e74fc6edf23a39cf33be25b987f444e96876bf8c07", "v": "{\"winner\": \"tie\"}"}
+{"k": "76c5f4cadc10762bff0edfccc9a1cbd7118b87a5b484b3edcd14c19c951f973f", "v": "{\"winner\": \"tie\"}"}
+{"k": "7e4b204f8e0c9d51a9658ebe4b970cda51177cdb7798c27cd9f89367e672ab32", "v": "{\"winner\": \"tie\"}"}
+{"k": "d1fb9bdba3d6bcd90600d8f9854581d2d77f0b1664df39b27d79d9d20cd3017b", "v": "{\"winner\": \"tie\"}"}
+{"k": "34c21d9fcbf8099d4d789e1efe6a3f5dd5598d09e5abcd4a695e87f92ab7f9e1", "v": "{\n  \"score\": 1\n}"}
+{"k": "026449681a8e2cadecd42ae694d669abc4863802d2b8e2a05d1fe9b102ca0e82", "v": "{\"score\": 1}"}
+{"k": "d524df73e7fbbc048d60ca1d73ec05a61f0f50251befdaa737805e8be12020ef", "v": "{\n  \"score\": 1\n}"}
+{"k": "a5e9bda14a9902c6c386a9c10ca05acada5f32698a04c38850ac2099a7bb3748", "v": "{\n  \"score\": 2\n}"}
+{"k": "747dae4b22622f8ded11ae49df70091a47ba153f77f9b51675d2786d3b502fae", "v": "{\n  \"score\": 2\n}"}
+{"k": "2cb718b62a582e39cb937a56c772df06f35269d4983d80442c00600f376e32b2", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "798a86edda75db1a2c855c7b008d257863cfc59273330d09913883f00db32742", "v": "{\"winner\": \"A\"}"}
+{"k": "851036533bc586c1a55b7518492cad647523bc86d25230d298d872a22366c46c", "v": "{\"winner\": \"tie\"}"}
+{"k": "26d3a40826333e4344206cbcd123367cce8daa6ddee02c542730006f03a97d54", "v": "{\"winner\": \"tie\"}"}
+{"k": "a33b1c165164766da1424986e10b08be518d47e3cf697452ff8c2a40bafbf564", "v": "{\"winner\": \"tie\"}"}
+{"k": "aeb950edf35344e9e54add07c43d209a66eb4921cead8990760b41dca7fb705b", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "8acd68d4f226837a2881c787d88a073dfbe6a4d648f890a4f335440e22af0f5f", "v": "{\"winner\": \"A\"}"}
+{"k": "24a1f89834d83be1defa90cc397e6749ce5b49f6155f15dda9058d8bf4cfea8f", "v": "{\"winner\": \"tie\"}"}
+{"k": "300937ad62a7d7078809198246b4c9746f3c1fca6dda739e64f4e4616ca6dd5a", "v": "{\"score\": 4}"}
+{"k": "0d9cef8936af200c2f7f31b8ca341a64c156fa06d34379dfe6a536ec7fc2368c", "v": "{\n  \"score\": 4\n}"}
+{"k": "147c1619925079f38c2f9353d635ad05adc9f9f695013df8a65afc44347e18ad", "v": "{\n  \"score\": 4\n}"}
+{"k": "5af671e549b5aea4c09c84bc4699226517b58decbaec0c07a8c62d9a95b3e29f", "v": "{\n  \"score\": 4\n}"}
+{"k": "79d24a645d9bd02cf5df249ed08c3fd54d8d6e1017bb3536a00ff8370023c56d", "v": "{\n  \"score\": 4\n}"}
+{"k": "a46a58d288e2836474cb1b0e4f47ff12fc6c35c6d6d366345265bef1f826cd79", "v": "{\"winner\": \"A\"}"}
+{"k": "fc241ec15c13e615827965fbe06695c15699cf00db2c8a9d29cb14bfb13282dd", "v": "{\"winner\": \"B\"}"}
+{"k": "cb67d5ca837d5fc6a5648a9822453423caeba23b084de05d5965fb226b5a17b6", "v": "{\"winner\": \"B\"}"}
+{"k": "56cf0ebef6fbccdc7472272f7495cfe914de9b4480d149a71beebceedd10c78c", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "7b44f3206e8bf660f13524d32bbcfa65b5bff87b7389b563a7fa2ec69fdee44d", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "425b6f31e3dea1d3f48e90725ac01533c1081225470d9c93cb29e9f1f6dad95d", "v": "{\"winner\": \"B\"}"}
+{"k": "3b8fbd37479c2a47d9ba3b6eed8be5bed5c30de42367f1c72fb65aa6641d81a4", "v": "{\"winner\": \"B\"}"}
+{"k": "042629c7b6d47ccb3426149792002ee387307f14462c9665ad710ace5febdffd", "v": "{\"winner\": \"A\"}"}
+{"k": "1267fcb6d1abe17a5f235c9bbb3bd3326f39ce850b4c3a1ccaa24129b1798c7e", "v": "{\n  \"score\": 5\n}"}
+{"k": "06d0744c6ffcf7f0e3eec14b37edfd29a40aee874cdca578857a69ff867e1b94", "v": "{\n  \"score\": 3\n}"}
+{"k": "6d37f4f78b2574204196d564813340c4591477857d5e07d4d2fdfa9b796745c8", "v": "{\n  \"score\": 4\n}"}
+{"k": "0e3e182f2a9882bceb90c5a0b8ed88ffa2977d13937972f2149423bb3ea1fe50", "v": "{\"score\": 5}"}
+{"k": "b08df037dc7a3e98ecac469e996f54b2526dd10b922f83d5288b7647f7cf41f2", "v": "{\n  \"score\": 5\n}"}
+{"k": "37c4cc46187714c74d871c3e1625c679f0622ba01b5e77b974f607c0fb31df00", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "bffb620d5fca243d153f2199e2f47e1001b4cbe7cbbe4e0e3c0eccf6f5bb4e50", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "f211964196cf1b6666e63e2be86cde73a4aeff07d8f4e41f5137eee319281f3a", "v": "{\"winner\": \"A\"}"}
+{"k": "7a051162714b9c53dde8ea87df087f353e635070138fb9da7293a92f2619f666", "v": "{\"winner\": \"B\"}"}
+{"k": "7208bbaca0f9f3b82ed800ab84941d847776cfbf33ecf183af47ee54561f4836", "v": "{\"winner\": \"B\"}"}
+{"k": "71e205fe18781bdc101ef229912e14e0926fb2d36205ef2965b1d63c59c7d9c5", "v": "{\"winner\": \"A\"}"}
+{"k": "4b94181f84f3c91b85eed1d0aad668be57fbf0a188a6ef6146d32b74957098e4", "v": "{\"winner\": \"A\"}"}
+{"k": "70a4bcbe91ff82439177cdcef8eb216381243e4ab3335ae66fdbc8c2c150de27", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "667b250f4e91bb42f8a93cbc9357133e4aaa62cc8b4f1fb1f2b2a51f4a85875e", "v": "{\"score\": 4}"}
+{"k": "b2414c5b125666c9a75b818391314b3207a36a5eeb5af4b58d4bd6e967008066", "v": "{\n  \"score\": 4\n}"}
+{"k": "83cc25c7ad6bcc25a1c0b750f8f382c5e638a194c183a79c0219b71a64572082", "v": "{\n  \"score\": 4\n}"}
+{"k": "1580a3092b6e22c43c226712c930b158324bac70a8f9f82f1d0219220c62daa6", "v": "{\"score\": 3}"}
+{"k": "911274648fb34916c402cd9e58cbbab69c074c14a3a4e68d1a9a6f3a03319efc", "v": "{\n  \"score\": 3\n}"}
+{"k": "032a9eb0450f01ace5d6ee91ccc8636d6366d99ef960bb8ed402e6647aabc393", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "96b47ec2316337f7e58aae6690e851c0f8c79984d74fa0ca1cb95061470c388c", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "2fc8802e51201f48e4b7c79e36c36d052e17a7b239ba413164719cf4f5f5bfa8", "v": "{\"winner\": \"tie\"}"}
+{"k": "9d89570442184592bdf34ece9f06bb5058d0d9f8d8dc2f4eb1381aea50a8ddef", "v": "{\"winner\": \"tie\"}"}
+{"k": "d6f0deb5f83c849b0713eef0269f24c4f92a796600e80067d7ba97e168373eaa", "v": "{\"winner\": \"tie\"}"}
+{"k": "a570a2b4f784c0769385cf7ad08c52ac6ab25a3f81db5681c24595d8c401e37e", "v": "{\"winner\": \"tie\"}"}
+{"k": "e8262791feca50423826b6490614d6f19747935bd4a9cc99bf813914ea2173f0", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "a2a6f778d627707f83d62ffab99f6e0da4dd9dfdf1ab9af419b0d42504c32dfb", "v": "{\"winner\": \"A\"}"}
+{"k": "832ad2e0455afee685e779f999b970687e99ef3e8b557bb4d6ab537c73ac3983", "v": "{\n  \"score\": 4\n}"}
+{"k": "c427ba5354fbbdc9462a81958dee9d987a726ce208a44f59437ee1025fbc3c97", "v": "{\"score\": 5}"}
+{"k": "aebe91f58c7df67504195f3083e9a2a4cf21f97e5baecfd2f740e7e83cc17107", "v": "{\n  \"score\": 5\n}"}
+{"k": "8664237700322c55b045bb81259c98b51fce705183aa7e28d471b39c63895f5d", "v": "{\n  \"score\": 4\n}"}
+{"k": "b3dfef6356f5f4a2bc06e6db16a29a77481f8546d9121113688e276fd882d606", "v": "{\n  \"score\": 4\n}"}
+{"k": "d8b860e6703240125e0edd6fd305a6511204566be7097ec12b1d5389225dbcc2", "v": "{\"winner\": \"B\"}"}
+{"k": "86c4b1d37da93268a4176e4b0061683effc047d4e3f9032d81bb15ca375add03", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "e526946d599d4984751ef1616ab81c8a00b46ec5ae49ecc29141e3081abcf2a0", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "7c299d931953f3760d803c731b2fbc3ad1909ef0ece7fe687881b83bbf2a789b", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "f82165b07e985b6f1399ae410fea5ade6e1877cc6f1ad09b1f647d2c18bef7fc", "v": "{\"winner\": \"tie\"}"}
+{"k": "079985a228e8f7ceacc0c0db1d044dd1c0a6e5f03d96d9e77e3ff06ca4ffb0bf", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "a0aaeed7cd832128e4def8aeb9d2053e1a131a4dd423a0ba855247de81945638", "v": "{\"winner\": \"A\"}"}
+{"k": "0a5683ed81b77559a67700247809b7de7a263eb5dfebddcbb431dbdfe3e73bfd", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "cfa4f179048f6d304aa3137c2200b72f9992b9a844f3dd5c7fc61d765604f3dd", "v": "{\n  \"score\": 4\n}"}
+{"k": "e4bf08b22d0140a4c82fc44e651abd5d2472aa0d752cc52fb55eb5754293dbbe", "v": "{\n  \"score\": 4\n}"}
+{"k": "a16e6b1859f86e6b5755ebead60ad02719b18425122b3abe018ba2f04472daf7", "v": "{\n  \"score\": 4\n}"}
+{"k": "b76dd03968d92bb8419b4c191daa13cbce2fba57ffc120fbe5fdae948466ceb8", "v": "{\"score\": 5}"}
+{"k": "ef5bb1448d2dec1e50babd08f48187f194b6df73df13b5c67c1d0e033c0344ac", "v": "{\n  \"score\": 4\n}"}
+{"k": "8db34a3814064e2fd1f1d31cbc6ad0642b1f70217752dacbc26387c95c13a2f3", "v": "{\"winner\": \"tie\"}"}
+{"k": "c76f4c6a7427b40babeec2caab1bdad297ad116b21202b7e1dc7cad251696bc6", "v": "{\"winner\": \"tie\"}"}
+{"k": "2dadeb0d60dff9db2bb8bfda688a9773db60804424d59242f5d1895dabf1aff0", "v": "{\"winner\": \"tie\"}"}
+{"k": "d5150448e98239a8218df13d0888a73c8f022b587057da4e879ea989e6bdbdc8", "v": "{\"winner\": \"tie\"}"}
+{"k": "82e675fa24d899a6d2749298e5f88995063fe79882900bf8cf2d858747e5a2ad", "v": "{\"winner\": \"tie\"}"}
+{"k": "8ba5a6301a2c9da313a90c2a2b9feb4c2f8909b36ae6d736a7a3c59707f028a7", "v": "{\"winner\": \"tie\"}"}
+{"k": "fba2564bbb5006b45b0651e0a6663c14839cf024e55d083bb8fe579ceedd40b7", "v": "{\"winner\": \"tie\"}"}
+{"k": "0f1226d47d528037166c0196b050c91dc1e5a3c640462d52c264024526828741", "v": "{\"winner\": \"tie\"}"}
+{"k": "ba8c9c7cc1e85dfdb00acb60d619316cd24efa3bd1f038f2800c44001de26636", "v": "{\n  \"score\": 4\n}"}
+{"k": "9c3365d1ea45f382727276c519b4ec340430a45a6eddedc7ea0fd3e91ebbd89a", "v": "{\n  \"score\": 4\n}"}
+{"k": "bbf3c2fdee1d9c8761e7bd92682e3b77bce053d466cc1cbfdf7ff2512dffc150", "v": "{\"score\": 4}"}
+{"k": "8b9d8b485f0b424586ce5f3ceac952a6a8ca807206a9655c604238d44c5aaaa1", "v": "{\"score\": 4}"}
+{"k": "c748f42dbfed19c250d4247b57f438d646c1753d0717cfc2c98abe9f810eaa08", "v": "{\"score\": 5}"}
+{"k": "66d500c37e19d94a200744cb1b495936430b75f8fff4f048b1c1d1db4bbb0a01", "v": "{\"winner\": \"tie\"}"}
+{"k": "d5ccf9cc0666dd97d9fa362d6544c6b8ab98cb5d47f94d31c0bceb93e0aaa6b9", "v": "{\"winner\": \"tie\"}"}
+{"k": "d81e7b724246cc9f0b8d3252c555d86da9c30e9e4625c8c3776c683e637e4d9a", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "95f104480d9257da966379fdf4dec907e64f210b6d2d3c957311e558f843a9aa", "v": "{\"winner\": \"B\"}"}
+{"k": "7d3563b933ead1e7674b96ccb971e10ebdb37ffc2e1d1323a7db264749dd8ff5", "v": "{\"winner\": \"tie\"}"}
+{"k": "83baf9913440875f0260125be8c631c5a6a9b97e54a7b28cc794e9ff72afa518", "v": "{\"winner\": \"tie\"}"}
+{"k": "f08b18601acf423f5146aa4f6f3acee4f38a813e4e4895f26ff5bddf8f0e7f24", "v": "{\"winner\": \"A\"}"}
+{"k": "cbbc71a9fbc8ef5a07ed6956fb3ca3cfefb3b4f9de5797151af2475df9970648", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "ac82c3b6b28ed2b2cf78971718296e8a3c6d1d37ff1dae3e33d618f0306fbd8c", "v": "{\"score\": 2}"}
+{"k": "92e107e7517017b498ee5680109bc8eed20f8d59984351642f64a1dd3ca90b57", "v": "{\n  \"score\": 2\n}"}
+{"k": "adeecf5458a5bc3a691331307d0ddafa438a1e2aecb34efe3e537df24f769052", "v": "{\n  \"score\": 2\n}"}
+{"k": "90339031ab1b2aec32a3e4c12a10359ba8d91b4341ebda4d6479fda201483f02", "v": "{\n  \"score\": 3\n}"}
+{"k": "d2d6c27759be0ff9071734eae19adf2d18a1e115daa05d091789bae73f123626", "v": "{\"score\": 2}"}
+{"k": "cfc9762323e4d33ad03cf6a216550a911588afe4f7489404cc55658e46f38326", "v": "{\"winner\": \"A\"}"}
+{"k": "e3f4f9d6253f1462ccd047389de5fff48b89e0f20bc54da9e04e77833fae41ea", "v": "{\"winner\": \"B\"}"}
+{"k": "33ce0edd1d35bcf79c0c340c3e0aa09e5e77b209adf8567e29efe425233d182d", "v": "{\"winner\": \"tie\"}"}
+{"k": "084b0e1a39163d9ebbc4c8f3babc41e0b65d5fc6e1340dbc41e7845214c1bd7f", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "fb7f293d69d473ad0273ae1b93e38d47747518d729f99f8cd2be80fe16cd2150", "v": "{\"winner\": \"A\"}"}
+{"k": "8c2d1149766ef7980eeaa549827a735252825487cf368763a048187fcc4275b6", "v": "{\"winner\": \"tie\"}"}
+{"k": "3b5e4b3b219f05533abbbdd9bac0157280f342ffd6d703bc6e9e361579688aa5", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "a9332686b47a29072a323b9039840911406839bc7a5f5dd5485f351db44536e2", "v": "{\"winner\": \"A\"}"}
+{"k": "15abb64d25a0a641dec0513fa1644101d138a62b4288c96e2697e212c7b7e82d", "v": "{\n  \"score\": 4\n}"}
+{"k": "0758b14bc972aed1930d0aec0f0595cb325ec44b083710f91a45bc112ae969a1", "v": "{\n  \"score\": 4\n}"}
+{"k": "50db3dd3d12b0601d486806b55931b8625f21a9145f0f4821ec5a9f125b2f744", "v": "{\"score\": 3}"}
+{"k": "b69b718fc1d57a9dd8ced4418f30530ff4846b46f203bf0a8bc0031349de5981", "v": "{\"score\": 3}"}
+{"k": "e7ead1934d5bc1e23c5259023a73e0eb9267d7d8e1ac3000f8afd3f524a51b77", "v": "{\n  \"score\": 4\n}"}
+{"k": "cebb99e42ff87429fb17d86322d37108d70cab689550286f4d9b42a85f50be2a", "v": "{\"winner\": \"B\"}"}
+{"k": "8badba546e8c1a576be489c964cbfb2fbff86fb2b498ad9c5f426dca72517531", "v": "{\"winner\": \"tie\"}"}
+{"k": "bab9af4d0c793a12f19d9a3e7aa8d03d27e8dd5cb629c2d3870153990971a866", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "79af9b2b62f48ddabe1fe03943a7715146409498cc0d5f0efa2db5a5469a3919", "v": "{\"winner\": \"A\"}"}
+{"k": "e8b61f39d28da4944082e56e5efaf3c2c83879ad9a3d9e5af76d7fb69d2aec88", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "85c39532115054c6474078af059271a6a7e7e1b2efb6cb3f04803e5cc3dea575", "v": "{\"winner\": \"tie\"}"}
+{"k": "929b13fe4165df0ff1cad2d3f96bb6b89df9c3cbc8c44b13d4bd5df06f7628f3", "v": "{\"winner\": \"tie\"}"}
+{"k": "dbf31b61a53b3cf5ac1a5c91611db123e1611eaf9847ab9bb0fa63760e6c40fc", "v": "{\"winner\": \"tie\"}"}
+{"k": "377340b6b44a9f6f7f60f818c458617177b81802862d963553a5ecfcf3f3b7cf", "v": "{\n  \"score\": 5\n}"}
+{"k": "b24f9fa3ac8214e4c128f196027ea3bb32f63cb5726c54886cdbf5aff2fbe240", "v": "{\n  \"score\": 5\n}"}
+{"k": "fc12a29163c38d7146f7bbfba9c808bf602fc82fb6760052a2744f08ed496814", "v": "{\n  \"score\": 5\n}"}
+{"k": "2e3bce0cd62fff0b32ef3b65525d4c5f1ac058d029e662e4e2cae0963bbccc82", "v": "{\n  \"score\": 5\n}"}
+{"k": "dd19c58be2488dbd4fe781cfc0a79513b74d5a1019b98e9d7aa65e64678040de", "v": "{\n  \"score\": 4\n}"}
+{"k": "7cfd6578c46ac06d8f57b424c4f4e16d9defcc9ec1955245fda350c282bdd3cd", "v": "{\"winner\": \"tie\"}"}
+{"k": "909971b30c68e237e996d6c1fe365ea13a6f19576a4de97801221d359e3cedbb", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "39d43b0fe58642913cf76388eaa7138f7639cc09c58ec260ac842be37fadaeda", "v": "{\"winner\": \"tie\"}"}
+{"k": "2f6df95288b83d07e4b8cc058ea95544c3c8deed685f31b2f516c98f2d0139f3", "v": "{\"winner\": \"tie\"}"}
+{"k": "1abcb51cd17cb37bc210ac1b50506f4c9e4be970316a872ec9a7b35ea0776364", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "ec9ff666fdd5076bd28d9dcd263100fafc50ab227b572b1a861d649105d30692", "v": "{\"winner\": \"tie\"}"}
+{"k": "806382891b8167bff71ea2206cdb5e496abc5cab46ba3bad0cdd25d2faf8a373", "v": "{\"winner\": \"tie\"}"}
+{"k": "d1f3eac030baffe4053b5589f75b5677d4bb8efd9e4b98dfc3f7e27692b5ef18", "v": "{\"winner\": \"tie\"}"}
+{"k": "9e93d2bb20bb0d9bd7efeba2a84f6ef058739f4342028b5d46e4e2d7054e8196", "v": "{\n  \"score\": 4\n}"}
+{"k": "30ed572ef0a6a58be74d8c48167a113bf957e844e719142e24cda885f9e7cbae", "v": "{\n  \"score\": 4\n}"}
+{"k": "cc45c2719046de50ff09b6fe251e709ddeee7b8acd954a5b086a7665d5fac461", "v": "{\n  \"score\": 3\n}"}
+{"k": "3c1e832dd773bfee28a288f399aac7ed5a604402b3d425c2a75912f24afd1345", "v": "{\n  \"score\": 4\n}"}
+{"k": "a3e06d2333c0698caaef2e46aff083215df1aeac1436cc2bdd76c03029f5ef5f", "v": "{\"score\": 4}"}
+{"k": "6d3a2d6e230e18c49940d94a08c95d3758972e9d4c6d7956df9107aff9d361af", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "2d03aa046f0698582450bda88528dc14cdd3950028c267ad3b8ca1f860457780", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "4b7dfeed17837d156b2dd04cefb475569da75e9328ea5fa0c76823d33bdb9130", "v": "{\"winner\": \"tie\"}"}
+{"k": "835a01e09a922087d913cae1de4d199f9236cbe148ffd4e6f1334045721c5ff4", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "05af62cacfe2726739e516dc9d8ddb820447105e327843fc447893f4790cffd1", "v": "{\"winner\": \"tie\"}"}
+{"k": "a6cda75424177d09bcccd4cdefc962c2c5431b6b4275d5917ced2ee3fb51eeea", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "84f463c1aabbf8ee37c941cbae59cbc48a3582fbba87fc3a6d412d1cdd46476e", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "dfeba7c1c0516b3ac0b0579e830d10a391128ee4003291bdbd815b8985e649d3", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "bbe1af3c891e39a30cb55e99a3fe28d974ade93e635295fa228a37185988d2a1", "v": "{\n  \"score\": 5\n}"}
+{"k": "6d64639e0dbf6ca0c2e06327256da3c36d0ec3d8e191c8caf3e6b644da72b930", "v": "{\n  \"score\": 4\n}"}
+{"k": "963c2a7b2d37e5a5244306b915c6d3567f9de21239deb6a67047a82d952b9609", "v": "{\n  \"score\": 5\n}"}
+{"k": "422a809e0c3d42b8e840a0b887186304268b1e37d479ee85b8c08833e849554e", "v": "{\n  \"score\": 5\n}"}
+{"k": "1b7d5a9b41292815aedce85cab36b316e52523d4678a40a25e7ed4cd8fae3f24", "v": "{\n  \"score\": 5\n}"}
+{"k": "eacab3f573e715e8711e45d880b1a0adbe89c005a076124eed81351cc1656132", "v": "{\"winner\": \"A\"}"}
+{"k": "9a07408c28bd692b4c6a329762d79cf0866decd4c89104dec06eb9e0aa6045da", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "87046523104cfd12c09a1b5fa76a7342ba4759c4675ddd7b843c89add44d4572", "v": "{\"winner\": \"tie\"}"}
+{"k": "0bc95cdf6dad9d56fe6edc80682709cecfc22e9bf331e971461a4eafbf492f4c", "v": "{\"winner\": \"A\"}"}
+{"k": "d8004ea04d98b9d949af53740af2d7473843228d127bb78a6c4512b63a990dbb", "v": "{\"winner\": \"A\"}"}
+{"k": "90c1f9a7a098456a1982a68fad3f59ea330a43ac1bd8d055374a2c803be6a193", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "75daaf539414ad5f3235516664e10e1d1a856c5cd0a39a2cf51ca73dbc5b33e8", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "3400bb714ce4ec0ea906aba9911ebb4b8e11812e196276ff4b015d09c2cc74be", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "5325bffe787acd62955147fe5fb9bdfc61f53483564a6e55745433b43efb18d3", "v": "{\n  \"score\": 4\n}"}
+{"k": "e05896400758c5c4ecf111846b01a179f3a285db550763c2e7884cc9bfc3a1ef", "v": "{\n  \"score\": 4\n}"}
+{"k": "f4710a4f6bf352ec969676dc6530439de79407ce109311bfaf990f5c5bec1824", "v": "{\n  \"score\": 5\n}"}
+{"k": "2d58403b8a83b7a8bbd02dc64acd04e9b3cf92adfd5f7cc6d05f24adf29f59d4", "v": "{\"score\": 4}"}
+{"k": "e507db0371c577bffdb48cd79818ff5196a1733e3620f14815e459728d04e062", "v": "{\"score\": 4}"}
+{"k": "5886de4866ead975c4268e0ffde2477afe3f23aaa3b50f8cd368437a16845cdb", "v": "{\"winner\": \"tie\"}"}
+{"k": "70b135f6b365c0b611087bf344a0ad18b28840b1973e983d098f2fe4d95c0892", "v": "{\"winner\": \"A\"}"}
+{"k": "0dd6d91fbbb3a9962dc99e8123ccc2b4bf9f980a764410aa867b7fb9bea84d5f", "v": "{\"winner\": \"tie\"}"}
+{"k": "280835146dd1bbac8e08be7a41dc5aff826e48fe1196f4d584f35ee0f2e6fcb2", "v": "{\"winner\": \"tie\"}"}
+{"k": "35f260d8ed75cc9852e54877b7f667fbb7973fa8593dbd8980ac4571c0f318e4", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "16f8238ceb3a18d06304eca362856e47e83e0a1ae8d97c2c70ef835a810dccb3", "v": "{\"winner\": \"A\"}"}
+{"k": "d041a3ac44eee4ccfc9c234ecf213410b7d65597d5bf27ad5b8d5d35179193f7", "v": "{\"winner\": \"A\"}"}
+{"k": "bc8f2969ba5ff75b0d1b17ba13eb1def4a383b444d083d240e7572785e2a51e4", "v": "{\"winner\": \"tie\"}"}
+{"k": "a91c3ab080cd20d63cef67c773d394f93116b27378bc6f7aef7fb9f2de11b8ea", "v": "{\n  \"score\": 5\n}"}
+{"k": "678c18a6b3758ffa3394947f78a91424658c6258ff93070411d2b94aa820e547", "v": "{\n  \"score\": 5\n}"}
+{"k": "d91178a887b0234b2001141258781844297967d8825d8ea82f657b014de5c510", "v": "{\n  \"score\": 5\n}"}
+{"k": "135ee89fe470aad892a719cc819d2b6b282cdcb46a2a7b41136acdb4d11b5c33", "v": "{\n  \"score\": 5\n}"}
+{"k": "a92ede8b2b4394df4f7a648dc541bb487bd2aa3d8313e49775ddeed16015c419", "v": "{\n  \"score\": 5\n}"}
+{"k": "c977173252c7f50486c06bcaff565910acd2a0ebdffab01947a1a4dd434ea6ab", "v": "{\"winner\": \"tie\"}"}
+{"k": "c4d381b5d7efe86f20376e02ac9221a85b1fa6461e97a39a8dcf2901a945a14c", "v": "{\"winner\": \"B\"}"}
+{"k": "32dd658edf6dd35c4ffb5df371fdaffeaa3a50064695aa18710f50611e6a1b33", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "5ae408ee9c5894f97bc9dd7887b180cefd36a84e798ef424f35a8dbf8b5ad9c8", "v": "{\"winner\": \"tie\"}"}
+{"k": "f4a5c0d455395aa88199b3554b8bb0a96e028535f5286af67f81e9206088d093", "v": "{\"winner\": \"tie\"}"}
+{"k": "ee0d2ed49e90b68891b48df371811f492264b1c577b87ee1f63dd922593d2557", "v": "{\"winner\": \"tie\"}"}
+{"k": "cd3215721c3e4723a4b063c20439451d6537dc66c1298a0423b786b4e54ec261", "v": "{\"winner\": \"tie\"}"}
+{"k": "b968518ef5bd4e809582a33467b378c1d5812a2fd861e7ad935937a28bdabaa7", "v": "{\"winner\": \"tie\"}"}
+{"k": "b1d50d9e0a9f82fc64948ffb591af3c899975e2a1d3036bdb4c747263576195f", "v": "{\n  \"score\": 5\n}"}
+{"k": "2fc5bc48baa2016ede95ccaf08802a38905c3562c32b4ec16a95ad1100cf6cc1", "v": "{\n  \"score\": 5\n}"}
+{"k": "c2b0b30688214557dd4f26185a31023cba40fca1d57cc7521e3fbdc56967a358", "v": "{\n  \"score\": 5\n}"}
+{"k": "1213b12ae42b5cf3c816ac93dc863025b74e3fd34a5d4540c2e8e229db24bd5b", "v": "{\n  \"score\": 5\n}"}
+{"k": "8805b76d333e58ac9c3d6625fc3a16d92b16dd6bfb42029b077b31b21052f576", "v": "{\n  \"score\": 5\n}"}
+{"k": "21f01f8fce45a1ebd16f63ddd87a8738799864fd8ed41273c206270a329753cd", "v": "{\"winner\": \"tie\"}"}
+{"k": "3a9088d5e297bd19d188260f8eb3ba698045beb66d4d4843cc6beeaec82969a4", "v": "{\"winner\": \"A\"}"}
+{"k": "d036af011bcebf5e1e355151781477f1a993841a46b75a4f54db541348590e05", "v": "{\"winner\": \"A\"}"}
+{"k": "a030fa0d10b8107b96611903ebede0c0d79e241264b4b5fdfca221b2c041a879", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "bda9c8ed5f256478dc2c7c7f39b7c2a5ea9eebac4138dfc4e19b2930627ade95", "v": "{\"winner\": \"tie\"}"}
+{"k": "ad636562564abdb5437918ccabd2a26444203b368ea6b98997142a5d54fd5131", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "a880b81d8a39ab2e18513c234c2b03b7398c602a145993b97fafe528b2ab97d7", "v": "{\"winner\": \"A\"}"}
+{"k": "40989c88e2ec5a9a7bdce94ea3a66120d3faf4fece2612bf085c83f4a320847f", "v": "{\"winner\": \"B\"}"}
+{"k": "094526ba1bba6174566a74a668dbae9b022ac20a5e8f8f329cf5143eab067a63", "v": "{\"score\": 3, \"relevance\": 4, \"factuality\": 3, \"completeness\": 3, \"coherence\": 4, \"fluency\": 4}"}
+{"k": "e05cf5f53ed57461bf06a48fb4bfcafaa5bc16badf2d995e6fc288bace598788", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "758b306dcc0748f464c6eee684b1ef0fd138657903ea812e9cead6a6578350a2", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "b2855a0f131884bcd3fdc4cd2ac9d69e9490bd786d9f7713ac3bb14ecbca12d4", "v": "{\"score\": 4, \"relevance\": 5, \"factuality\": 5, \"completeness\": 3, \"coherence\": 4, \"fluency\": 4}"}
+{"k": "780027e7a918bca88ce4719f7dfd9d3338b8683e917edd0aea574eaa099889a2", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "561155e658f3e6ea7d7bf1e74e757ee06347adfe27c254298f5e21a0113fa31b", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "bf9b53c21d692339bc9231bc7573490f7e7b4fcbf38c2033ad40b1783ee05ac1", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "28d87877dca7e1c2907b15a68ca503adefb484521ebc37f30bfdaadecd5ffef1", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "ab210230242f59eafed65d3917b883b92d9f73272c17beb401d5fdc089a5d5b1", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "495a7b43578b2289c3d4d48e927b689f6ab82587ee6b41467a480a753d47fc36", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "a6b1ea697a7318131c85a700797d8c886cd17e60edc3bf7ef203cc39c14a5113", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "eb344bb9b03e07904830872a540ed17c1c25722c9dec44643efd87910dffa98b", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "9c224aac1e7207b14fe83cf07b8c0f9b1d8d0be37e57de6ed206cf15d6ae7da4", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "c009212dc358722dcd9ffcaf2ca9fe4d790f221bf8a1afee762d798bbb8403d1", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "ddaa5901dfc2246996e0d2b7f9b812a0f72dfb5c7ea14f99864785f475ccc706", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 3\n}"}
+{"k": "64769768e0e0e02bafeb9d913b878db6af8709e6cd71c4f8128051a2b1d73a82", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "1da490c361e26a12ce2adba0cb7c8ce6c2a50b7a4f965bd46991797910014f52", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "51d703fe73fdbbf956688b8b8f8f04e16385268bca20feb920f125fd74b47904", "v": "{\"score\": 5, \"relevance\": 5, \"factuality\": 5, \"completeness\": 5, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "d63e7705c3cec8e98e61b5c56b1caad620d9f79c9d57efab2a3e6071d670d533", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "0d508898e01d2265ded89a6cf712d266d739b12bd75369b67455a26902979387", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "8ef5400b506795488535e1da997706a5a4c2f99b70e971182266a2aa50a9afc1", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "fb017d23d0e54d09b9454090d812695ca51a7e7b70969843764544a2a74cf61b", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "ef70ed3fc648b56b5b6043d8c7f1ec5cba130ac9b667d7c8cec0ac93e1fbf950", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 5\n}"}
+{"k": "3b116df5d14f9cf9dc5b779cd6661cd5f9b3ce98dd993e39bde5825daa253cb0", "v": "{\"score\": 4, \"relevance\": 5, \"factuality\": 5, \"completeness\": 4, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "9a5873784f68ce92fabfea403ffee27f10e4c25756b3076e14704d05965d85b8", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "68202f677de5c8187b209d427f9ba17036d957293965d3c214d0de8bafc1e6b1", "v": "{\"score\": 2, \"relevance\": 3, \"factuality\": 1, \"completeness\": 2, \"coherence\": 4, \"fluency\": 5}"}
+{"k": "abb7ee6da634b1dd16acf18d37fa57097a5ac0a9c425aa8090c2b7dc9e25bee0", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "938973fe84637381c9167205751105e3800ff23c71829ce8e496c068968e2add", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "130fb8e071ae09eb6970d96cd7833a704adca177440d6d1405aa3d922f6e80b7", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "f56e124e1b656732be110350b97163c5dd9ab3a535f1db6c0ad5b5dc434811eb", "v": "{\"score\": 2, \"relevance\": 2, \"factuality\": 1, \"completeness\": 1, \"coherence\": 2, \"fluency\": 3}"}
+{"k": "4ee70d51a54e6a071e53defc0ab9c56e652dcbd795fd65b487c990da2cecca6f", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "4fb9ed1d8eff1679aea4d259f4286ec719df2ba253762ac087b62ccc63af5833", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "56c59dbce9b8435643625ac3c0c01feac150ea11dc4acf792250cb91d527699e", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "fa79b01b9f2103f5e3fa89c24e23a355a9f78bcde5ac95b9c73dcca5cde91048", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "b226256c6a4566b80cb9029109490509bf7a90831d6d1eb6e9c5f39645ddff8a", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "1d022805191ba0e02bc4138f0fc8325b2ceb00e55815b69735db757b0edd1290", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "e7006baaf8eb3a331a30a4b25f0668ef8b343840096b86e5607feead07118a36", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "e2604d224eee0e4c903f5402faac7ed121f35fdb25478626d249d588dc0f1185", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "998a872cc0ed2e9bb662a15f562095f89ff85c9954489175f3927880be484cf1", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 2\n}"}
+{"k": "090e86ab9ce8e1c4f2121435bed722a5f731dd61e4de5f9cda36916b7869fe4a", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "d3763b52cbd772a609fa476cb4700becfa760045dc6c30da1b9f840fc63aaa6a", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "94d50919f3a3a2434e58088b85379a4f4bc6038447ae244ade1c74a093514325", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "598842e8c43ad2d8877821ecb2410303c127c443c5e81c42c1f1a6e065216a01", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "1e071152569318319711b165a84ef123d6bb85c006a9a4ffb3c72d02f1853fce", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "72ec62fe725e4c7c1f33bd2e69e14be0e0f429a7684d8c81115568b1bbd99604", "v": "{\"score\": 5, \"relevance\": 5, \"factuality\": 5, \"completeness\": 5, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "470ed0a99347f9d7980210a71ca3e8313117932eff7e14591739a623d19fa7ab", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "f17b5021d9f9c44178b12cbb75577ce69d58cd59b956db60e6f936f2970eed17", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "aa9d6e8bc04a1cdb3f322b1bbea5f597d8f323754761c3361599bf8cea8ac01b", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "1c8aa863a5ae290d33326cec253a4d114ca89e214940e93e9dd95fd5398bdc14", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "547b98f1796d85c12c7cfca812c12b6ac5c086da244b9466d183c4b8425e62fe", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "98a8f97e1764c04198555f303e3d7748e77fd6821d7f5725d7300c598e662ed5", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "5e10d97120a8c81dff1e9d640978f9c34a7010ac2018fc7435a3a94d11ae6c19", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "8d2735f89ba5d6f0c6e76d3b94e08ba8618207cbf80bcdfcbb8b31b5540e932b", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "2c5c8713cc4460dfdf66506971a2ff11ba6cf27d50a4787e05f77822539d3053", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "5f2b4b6cedd7acb67cf134776279af81032c0ec181e53acc9fcdd76c48c6d865", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "5e700516a518642401e1678cdd42bd993840bb06a61f6be5827de0b510fff4cb", "v": "{\"score\": 3, \"relevance\": 4, \"factuality\": 3, \"completeness\": 2, \"coherence\": 4, \"fluency\": 4}"}
+{"k": "e0e8fcd425a198a7b4f790f3f4471b32b4f9b7ee004eca0e2a8115cc4ca30dfc", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "4359471373aa1302f5ef59fa036736f324e243a5f4c713a96f8b59009c389138", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "5436d9a2532e22257c7e008cd288158ddc5f844835ac483cbf098db52983538b", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "e5108406bc68f388a473e4922e6e51019ff258c4725a625eacb183c203f51ce4", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "ceae58d7e2f66c477e4b94957dd2d8df0fba545a33eed37c3d7f7460fe242677", "v": "{\n  \"score\": 3,\n  \"relevance\": 3,\n  \"factuality\": 4,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "c2825a3b29b1013830f5132dd27379cdd5305a24bccd76b4b2b9f3fd2711a448", "v": "{\"score\": 2, \"relevance\": 3, \"factuality\": 3, \"completeness\": 1, \"coherence\": 2, \"fluency\": 3}"}
+{"k": "cb2d3738773c8e8e5d54196a04ad1f529e37e32782b0179ecc77b3337ebb3222", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 3,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "c7b88be17b6f7c38a5c49ed8ce6c3211ba1f570e89b7f1ff19101361f1f4cdd8", "v": "{\"score\": 2, \"relevance\": 2, \"factuality\": 3, \"completeness\": 1, \"coherence\": 2, \"fluency\": 3}"}
+{"k": "83bb989ef61178fc92db0fdd1795ddd1fc51d9c4e637110cc59359bb294a5a45", "v": "{\"score\": 1, \"relevance\": 2, \"factuality\": 1, \"completeness\": 1, \"coherence\": 1, \"fluency\": 1}"}
+{"k": "25c4ba82a3d3c06eaf39a34b04b5173c1db828f827c9ff307f8b06b4d56d0e46", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "9de44a74d569878aad60d35a19f18777e2f918316534b8752201f7a1b0a1d40c", "v": "{\n  \"score\": 3,\n  \"relevance\": 3,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "f9779b95aeddbdecc59e881bd4d7974e18aeab1b142155bdff1eef5845ca7277", "v": "{\"score\": 4, \"relevance\": 5, \"factuality\": 4, \"completeness\": 4, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "793ea9843007491f35ee38a2360bb7def238aab64cc91d95130852b51cbbde63", "v": "{\"score\": 4, \"relevance\": 5, \"factuality\": 4, \"completeness\": 4, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "929af39cc247f95140b021ecf9314ea7899972c36441f396f46628cb13043969", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "4604dfc71b2fc596ed89b0cc9918bcff2ba74ca6107af8eecbd0531926abfd2c", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "215f1494a5d8dd8fa925d44394486927326bbcad65e285c7dbfacab11a091575", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "33b19bdf7c77da65e1f9de0353f33e8c5bd09f93f6ec1fe434c64a15214cca24", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "874d2af7a855e1cc132224dc51e949d5612740c71522e919a47e28dde5bc6b08", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "c07871abd1e0ef1772128700cd0267a886815d9f51341cd891e8d917b2bd2701", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "525f7bd8114b522bba418582a6b3592f999fa5a4eb6a4faacdce0167878f7c04", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "af930ad3ff6420ea82a3dc0671354f59b0c349c8eb8729675ed6ea78c8127fe0", "v": "{\n  \"score\": 3,\n  \"relevance\": 3,\n  \"factuality\": 3,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "11c9a2f3e06f90cb45d17cc61d14f3d6aa7877ebc4948bbb1680d2c9f8f37ec0", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "45c1a33cbc812bd7ec40c498a3a855347b2bb97b065bfcd890f822f363280dc2", "v": "{\n  \"score\": 3,\n  \"relevance\": 3,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "754726a79837a8b94d18f7b23ec5a00196090e41ce45fc89d3400f77f67d4eb0", "v": "{\"score\": 3, \"relevance\": 4, \"factuality\": 3, \"completeness\": 3, \"coherence\": 4, \"fluency\": 4}"}
+{"k": "ad8c123b96be11f6e9032eccca6bef209c458bdb11df06681ef6557a07dac942", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "a439cb0c27bb554bce2b40128ec49c102a210ad39e2b8b44daa44cd61989e010", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "0a2400d805e2a82cdb6249b6979b33954c752db3743a2e69ec0cf3f1f73d5247", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "54889da1d4585d6a0bd0f399877800298e97813cbecb4fae5aeb66221f2bf40a", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "8b5066aebfae06e68058939373eb7d08a4aba93733a3c022ae409bf4b054578e", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "6f2d6e89511d5e3d85045e854131a0bce5b7b13f01b84dfdbdcf9ea3fcdd6e22", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "a63d0921fc79b828b16b412cbffd394b7ab2f7fcad795e48cec3edfd3de67206", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "8143e0715cf1f112e9916eecf41d9f2ac07a20e11e109e5912bdf3d50b1bd675", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "bac6584880250052b0b02f9a36ad3d5581e9e78a8bfcd53e9fa1bfe0cb8bf65b", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "c7c448755fc3a6a9d931c1593820451b2441f2f3408c16b23680d93cf4c9e092", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "b184af9e74e66e05390777b8e8b36fce49f9e7abc0004d3583c911eb2dc18146", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "6ef6956f69b27ac785d37e8e2632e369a748f3eb8969d94d412b9c3e746629c9", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "d393d36444fb7ac548b5d4424aef585cffe56562359fa1e58b0cea617b3cf0dc", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "831ec5d7f5104c1bf5bb49f56ab7b2b52fcb462efdfeb70a7e7d353b9d57ce39", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "40d837da751b48bd67e5667ca8b3b19588e25dbe753777eca0ffdc7a10ab42b0", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "55de5886c37c66b21447be173179cebc6313980dd862bf3d100c42ad638591ea", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "926b1c122c11d134f3dc4591f97dc43f4b2991eaf2d0f35d9933785d329b8d9e", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "06c824d629235834596010e8d46c96e910891a3090f4b82cf9839b5678fc1b7b", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "8277c25c5839730abbf76ae454b87405885635d98ddc252bde2bc422958778d1", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "245487babe35330221262c8cdccd8b3445131d0b8d066e0f6bd7e5819372156d", "v": "{\n  \"score\": 3,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "98755088b697000b1b4f3346b59e1feda7e4f68b56ffc279be86114cbdeafe27", "v": "{\"winner\": \"tie\"}"}
+{"k": "aefac5f8aa0ba2de676fe2010a25ed979703f58f34bfc01d6c54d055a26de941", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "984be11deb99eb205c40ef52d2c3ee277a4074a05e98eec947f399c55f3b544b", "v": "{\"winner\": \"A\"}"}
+{"k": "4452caedbc9608a0a3bf9e1f09bfd81a243ec1d38ed8ecea7d699e3c2961db26", "v": "{\"winner\": \"tie\"}"}
+{"k": "2b22386478c1f95dc3056a554ca912fb1138bd1140e7a34d7df1d2230b0fafc8", "v": "{\"winner\": \"B\"}"}
+{"k": "18e4b14ad0e6c1c6f5895fe31a3aafb88ab22e3ebab4bde4b3f55d243ce7def6", "v": "{\"winner\": \"tie\"}"}
+{"k": "334d2bc4075a6ffa14cba3ff5f4cd7a11e4c3ad6e258cc333519495de750f5bf", "v": "{\"winner\": \"A\"}"}
+{"k": "b5f17551c32dd9aaaa087dde8ff7579a45ce0a251271af1b56621d8c9f171f5a", "v": "{\"winner\": \"tie\"}"}
+{"k": "7e5012de9bdec76784b23211b9bf5975a44c191f129911a3dd4727faba4a0217", "v": "{\"winner\": \"tie\"}"}
+{"k": "da410a56ac8d34e07d7025a9c0eaf663d77f137850e1185bc26725e1426332eb", "v": "{\"winner\": \"tie\"}"}
+{"k": "5ef58c5381380dd9d8ddfd687bea814e2ef3b5b97f12cebd46fdb5b1131b36f7", "v": "{\"winner\": \"tie\"}"}
+{"k": "522ece209a8055275d45046b8c82e67e3ef9f46e4e91f26749a374618caa3e26", "v": "{\"winner\": \"tie\"}"}
+{"k": "4c3dbd7f81ed13d68f8e6f32d6260d7d78040d9426b48fc4a0194533351453e3", "v": "{\"winner\": \"tie\"}"}
+{"k": "ce1f753aff8419407e934c649d8c1e9d1602352aa60b3d51345808588b9a353d", "v": "{\"winner\": \"tie\"}"}
+{"k": "c5e7d0d3c1c2b4ac2462ae72aad110e6896e00b826da2c7e7497b3d3db3ddf75", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "64167c56b6df9ee8b9ccc60c20e016ed54dfb33029d9dd6b746be9f57c385048", "v": "{\"winner\": \"tie\"}"}
+{"k": "ac5dd9c17d07648f244214738a869a6b3405204c21c89a2a9c3939a768c83f12", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "20653ff613f9b563fc50cf272760cce29851bb751164c16d3393d4b36d3c7e91", "v": "{\"winner\": \"tie\"}"}
+{"k": "3b405ea82af7110831878c0223f73be3c7b508887118ec79740c2f174fc888bf", "v": "{\"winner\": \"tie\"}"}
+{"k": "ba1c56026d1717fe95a56fbca92a329096af7e367e22cadfa6f9ae59bce5b22a", "v": "{\"winner\": \"tie\"}"}
+{"k": "56377bcea493c9c27844e36f176d42be9ccd3025e72da48568ae4f01e8198fc0", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "2684814c6273fc4b0851fa64cc3a7df09f62e6951147c64d16fa9f9dd585245e", "v": "{\"winner\": \"tie\"}"}
+{"k": "5270feb3f482a6576cefdfc3fe4d979545995fe675d96f45998667a5245135ab", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "f4459eeae47c545d206c071e4985ce9d385ea2cb49b85f4be92c9a79556a58cc", "v": "{\"winner\": \"tie\"}"}
+{"k": "4e6e4380ab630b36dc43d4104d41f143acb97b645c1920e4bf205d83dcbc6c6a", "v": "{\"winner\": \"tie\"}"}
+{"k": "1bcd08f4c0347731ab4e90faf4133685a7aff37e2ee0d1cb689fddce69594f4f", "v": "{\"winner\": \"tie\"}"}
+{"k": "cd40cf7fa50b14460d6f863ca2cbc3531c9523cd16ed9b00b13191c26c897308", "v": "{\"winner\": \"tie\"}"}
+{"k": "3e6e9721cddd25a496520da107ad00d481250731b8d653896b6ca894c25aee90", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "030a69b005d4670198f442a059498a044e8f0b2f029b579bea33d89150aed47a", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "594fa4a60ba2a496a5c409821d6a019c40c610552223e10abe2dbaafbfbacc34", "v": "{\"winner\": \"tie\"}"}
+{"k": "d0cee12ef433a9f2c581cb584f99edfc934a61269331cd23787835b62b8f5e7e", "v": "{\"winner\": \"A\"}"}
+{"k": "8cade85e3bf6f99eef8958abe9d6b93661f6370fd536474e81b6306ab9a361c1", "v": "{\"winner\": \"tie\"}"}
+{"k": "2bcce3061767ad787368d10a4020dea37c1d53b8a7d4027dea4f4524e29edd8b", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "e7fe88f7bb2d3cf3b1f40583e15e34b8f409bb45acca1ff50e92e121b98b6dca", "v": "{\"winner\": \"tie\"}"}
+{"k": "ff3634aecf1615a81122eceea75549fa73da8dfc12ed5851f820166a91edae3c", "v": "{\"winner\": \"tie\"}"}
+{"k": "2d919ccff265d9814f0b13b37a997335dcccacc6e891bb4fcc17923434f41c5b", "v": "{\"winner\": \"tie\"}"}
+{"k": "de706f920bab35dccf564bacb671c72408af52a5f2d374516bf0e139295a6016", "v": "{\"winner\": \"tie\"}"}
+{"k": "0179a1763f08ade0eb9ba60c20e11b6ce959521461c57fcab4a349f019d0c705", "v": "{\"winner\": \"tie\"}"}
+{"k": "29a95a75631ca2b91150f76f486a490e579530bf226c4e4e3e97e7e701c19b9f", "v": "{\"winner\": \"tie\"}"}
+{"k": "200b0c4a60b020490dbdc6720da569563dfdfee2d8c5ecf8666443e718e50d4b", "v": "{\"winner\": \"tie\"}"}
+{"k": "e1787a54af0f11d23d2fa0f6f607afa1fd661196eccbba3ab8309e0a31d120d9", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "dd9991abcef1ac3b7929e8baf20f6c6d79c4bebeeb0d0d74762e6e99ed649b67", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "fc8566aeb1fe989df9aa8ed3cb4d557f2792a313b108216ac508eae002580bf7", "v": "{\"winner\": \"tie\"}"}
+{"k": "17b2cc19de15abf901f64a6cce512ca1d7d1a99298623874ca0fa33313327fbe", "v": "{\"winner\": \"tie\"}"}
+{"k": "c57aae7e29edf18d07933e3ca2f9d2861f713db413982953809adbd1f53ab89b", "v": "{\"winner\": \"tie\"}"}
+{"k": "5b4d1891026e3689eb761667064d074a66f76717b35b8c6e49ea0e7f36092673", "v": "{\"winner\": \"tie\"}"}
+{"k": "973f8b0a2da3305eb1b18c25992cf3cd4856290267c85bae68d36694c89816ca", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "ff3ffb43b45773a3da0db53966effd7068f865311c9c556f32cebf265bef868c", "v": "{\"winner\": \"tie\"}"}
+{"k": "ec493047a7729aefce0180a0a28080c4a7d82b3f70b1cfad406ba99b7c0dc6f6", "v": "{\"winner\": \"tie\"}"}
+{"k": "73ec4834ba28ac693cab9b50229ff6f0bcb23a14b9f80682906e27598ee93a1c", "v": "{\"winner\": \"B\"}"}
+{"k": "1e088ee11cc4440d78d07eeb5fd369d40ad987f519effb8b569f4114920c5cb2", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "b4a4a6462c5f3292a372487873dbf3855149678f0dc77388ad69e660d2ae90c8", "v": "{\"winner\": \"tie\"}"}
+{"k": "442ddd4b83f4d2b18fce106a7554f78f17cb07d09b500e7a09945403a394525a", "v": "{\"winner\": \"tie\"}"}
+{"k": "112c15565e8661c26e8d444266d90a62972296cf90569d8bfe40fad1f729b16a", "v": "{\"winner\": \"tie\"}"}
+{"k": "7eb73d982e2d4de93a2fd854e18b482dcd977a88f1de2a70606e9316f99e8ec5", "v": "{\"winner\": \"tie\"}"}
+{"k": "4ef419ddf25682ca5637b6546406e3f4d2989474fba609b3e88d37d0aae06ece", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "d69ab9f2047348e15527129997ba41929fb14acaa09b00959a9970a92b206605", "v": "{\"winner\": \"tie\"}"}
+{"k": "1a65456172d169f139503f44d3c80beb0ef0306890193c5b62479098184f0fe8", "v": "{\"winner\": \"tie\"}"}
+{"k": "2ebaac125c437d1c302264b74538f0e20929842cd28221f20082568f49d13031", "v": "{\"winner\": \"tie\"}"}
+{"k": "ac2ecdd2c8bf34407e2f78277360f573f3ec2d348e7ed9ff48547611acb68232", "v": "{\"winner\": \"tie\"}"}
+{"k": "6ea8a09336fe116a435134150ca96a5aa0d744a6aaac899da23ed7820f4a81a6", "v": "{\"winner\": \"B\"}"}
+{"k": "fb7508d4225c28744a689595ce393f234174110c1092c88bfe14eca615bcff7c", "v": "{\"winner\": \"A\"}"}
+{"k": "56aeaa0520d323b159c1df36697f8a7f540502f6b5c6b94b5a3ce73cd55bbfcf", "v": "{\"winner\": \"A\"}"}
+{"k": "8ec7952e3fe0d0146406c8758d871685e848f78744975493b7beacbeca9d12a6", "v": "{\"winner\": \"tie\"}"}
+{"k": "b2f6a6b005d0a8c2c453d1ef2fdd052145e6542fe5efede6a54eec94f3ad17a4", "v": "{\"winner\": \"tie\"}"}
+{"k": "852795568047f3af6d8943a6763350a816176695f054c0002f95a2e5b21ce7d9", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "705c3420936862132e31133a0043ba4bac5eb16fc3a6f97df623a852a46f5e0f", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "db7b43c1b030e724ff16e3a091b246f1221c1a4fffe57cd010151dfe105e1a96", "v": "{\"winner\": \"tie\"}"}
+{"k": "446357b3cb1d7cdef13baf29d07e2e5638162154a1575af47c94af3336c03b72", "v": "{\"winner\": \"tie\"}"}
+{"k": "b961d7e3a66a2a67b5113e633c51850e219a38b397d3e495d894761db2cf13f3", "v": "{\"winner\": \"tie\"}"}
+{"k": "cf6b581b23251cb00f5873bc489c8afcea256192acc623bcdc4c4dcfc3bf9aed", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "16c25501c30da98a75279918f5399d5e1bf5e34c5ccecf4daf8768bb6d3d4ff5", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "b2bb318e3b8a5be529ddbfec7710690e22bb7940ea9b8e0f6e5f3032ba043b10", "v": "{\"winner\": \"tie\"}"}
+{"k": "bc8111ca72f01d46712dd64df96387f073483390f238faa31f68602a32918ad3", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "a72e82c9b9d7daef310b6791fd88ecd05e9bca3f68595ec759b7b924a2941488", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "2198e79bfc480439d98b1833083278816831c58e36dda11a8a26981884039608", "v": "{\"winner\": \"tie\"}"}
+{"k": "a8abd0ab7a9912fb8a408e4050022acbedbc607fa29b649669e294a31fae64f7", "v": "{\"winner\": \"tie\"}"}
+{"k": "9c777e708c1cb3e1098940415d1247e0125b65a5d9df1831189de34c951f3729", "v": "{\"winner\": \"tie\"}"}
+{"k": "f24ff2936d5bd1c6a6cd0bf154ba25525cf965cb48f51da91c73ae4c9d7eedcb", "v": "{\"winner\": \"A\"}"}
+{"k": "2931cbfe9ee40e19294e28878342fa127cb947b4b83c806aa0f512d19bc6ff3e", "v": "{\"winner\": \"B\"}"}
+{"k": "9665cf05fa2215b5e2bc0bddb28a33bc5d6ebf2ee30cc79673842e3625c1bf64", "v": "{\"winner\": \"tie\"}"}
+{"k": "80ac5a5181640708975eddc6072aad9d4eec07b4a5634bbfce52cbb837a30242", "v": "{\"winner\": \"tie\"}"}
+{"k": "48d18034e42966c428281a79c89a32f0a622d9c1424f486a552026a2b60a33be", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "cd1df51e888534e2dc6f8b639bf349dd4fa2b6baa8865da6f41d5d82758950f4", "v": "{\"winner\": \"tie\"}"}
+{"k": "798790460515330421b8f3447f25e9253cae52e059273d3400c179d7ed8ebabc", "v": "{\"winner\": \"tie\"}"}
+{"k": "1982692e352e1a1109669ea57ac43aa5bb99ab69d685717cb70221eb17d9235e", "v": "{\"winner\": \"tie\"}"}
+{"k": "1c4cdaa5f5b2dadff3882db3222c5177e476f7ea049ac16eed171874813da88f", "v": "{\"winner\": \"tie\"}"}
+{"k": "d18e3b41764e3bd02db8d4020d3c81be83add47d695862070ae05d8976fcfe6c", "v": "{\"winner\": \"tie\"}"}
+{"k": "9276237c92edebd0d89bbe7fb45adce1ec0c71302151c6543de9fc2650324f6b", "v": "{\"winner\": \"tie\"}"}
+{"k": "a3b3f20a47bdfff5e741c0cf9e521f5dc9e70bc2d50b31605bbd4bdc81033f37", "v": "{\"winner\": \"tie\"}"}
+{"k": "87770491ce757fc180205aba4d121274f17a0c34b35825a408f0cd78b6a94dbc", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "f30ed5552db786d7982f1bfed3a48262dfd175e586caa26df6b4974acd3981f1", "v": "{\"winner\": \"tie\"}"}
+{"k": "83ba6a4786b025b1f0cfc3e3ca663d5ee3f9175d65237246cbbbb85bb397a326", "v": "{\"winner\": \"tie\"}"}
+{"k": "f41bf13654b1b26ae42ef2de9fd8884c1a181322b61335b9edec7bddaf75cbd7", "v": "{\"winner\": \"tie\"}"}
+{"k": "7cdcc262baae6b5bbcc7553fcde23383c0db29dd2a47bfc232480da35e897782", "v": "{\"winner\": \"tie\"}"}
+{"k": "29d9880b0bd560208bfa1d185fdc1de6444ccbc02c99e4240940b61aea68d5e2", "v": "{\"winner\": \"tie\"}"}
+{"k": "181c07cc68a5c285adbedd37b2a9b941f20b29bd51d01db2d9627a1ffbb1dcac", "v": "{\"winner\": \"A\"}"}
+{"k": "852e1e6a3ec1c6a1daf0c22e3c336221aaedc0f037f16baf77898fcbc79a77e3", "v": "{\"winner\": \"tie\"}"}
+{"k": "36edff3ec00f1a63007122a9ae017c9490d87ea437a86e53529b92470c1a259e", "v": "{\"winner\": \"tie\"}"}
+{"k": "9ab487efbbea1b01cbea002044b1f5f6e596d1cbfa8e5797edaa3aba1109f949", "v": "{\"winner\": \"tie\"}"}
+{"k": "cedd6909f97016a5ff772d50d3eb98328c280c0d16bdc8e3ccc19157ac529a66", "v": "{\"winner\": \"A\"}"}
+{"k": "495a5fa52d9526bcdb25c14107edc1b08358d514c1fbf3519aebb5395bd8f0fc", "v": "{\"winner\": \"tie\"}"}
+{"k": "5909bfdc20c841ad27ac8fbb5ec2a19d65acc67012b259433f10685fe6ce4a23", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "6a6b7c85b089abaaed3f353c4b62548db1f6148212ff45057d4688f44a1f19da", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "815208b9d2304340b5e1dc186bf813ce242caea5c9e391a4478a0b3766d61fcb", "v": "{\"winner\": \"tie\"}"}
+{"k": "8bfb556f8b775c39ded9c137cac88626cd3151307661faeb35adaf8d53ddb0d4", "v": "{\"winner\": \"tie\"}"}
+{"k": "ffcd9e40cb37471388a774a70b57074582be3847fbfbb6978fdbdcd8c6ea07f0", "v": "{\"winner\": \"tie\"}"}
+{"k": "e69c2a8d4662ad56de0780f9b618752ab8574b28abb2fd9c1a845f814890a3a4", "v": "{\"winner\": \"tie\"}"}
+{"k": "e93fb47fcab7d4c812d903f2789221415a0b5c7ce73ddf0d5db26b82782c1a66", "v": "{\"winner\": \"A\"}"}
+{"k": "e87c2262f584297bf67fa0a63364a31165c46d807a9a273bf7c4c986c1b54c40", "v": "{\"winner\": \"tie\"}"}
+{"k": "05278e0ee452b9477112815fda93c894700cd68d487104b7ae6cb4ac002207af", "v": "{\"winner\": \"tie\"}"}
+{"k": "acee468e4de0f99f298ae345c91897d187c61d62c7be58250904150c6acd2f35", "v": "{\"winner\": \"tie\"}"}
+{"k": "46efc01ad47391d6c981ae36f7690a5d81d14e37c9d6207aaf45fe984c27536b", "v": "{\"winner\": \"tie\"}"}
+{"k": "3df49275ca9364423265300ca94f945e4df7a1f5a1ee968ddf65a01b876dfdd5", "v": "{\"winner\": \"tie\"}"}
+{"k": "65830b663592c373c057855b2aad7ba42cd44d1f06f19fbac93cb50bc11f9070", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "0bfd74133992eb64e1e07f343a1a0cd9d965d140c81c07807547b9cead4ea8f0", "v": "{\"winner\": \"tie\"}"}
+{"k": "b0e79bea5bfcc89f8883c44d5befd18528d97d2d5ae17a3f6bebc3d3529c8405", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "3c3204c6201bcf821c6ecf51cb0e278e547ea0aa94b561a0f474118a86320c91", "v": "{\"winner\": \"tie\"}"}
+{"k": "9837b0b0fefe24a071b7eed1c1fc844ab1bd6a46c36e1d3176143df5f2c6ad56", "v": "{\"winner\": \"tie\"}"}
+{"k": "3614070dd178bc2f8ca04312c86a8e0bc1991794b58b13d0af8ac6e749d4b40a", "v": "{\"winner\": \"tie\"}"}
+{"k": "d9352d40dfd4da8cab2e0c1553d9cc4694f41aa3a5806a0c457a7e666e1b45c3", "v": "{\"winner\": \"tie\"}"}
+{"k": "8063d8fd569c12ae5c5d5169e34bcd26baaa913e1ca557e0e8067f225556c65e", "v": "{\"winner\": \"tie\"}"}
+{"k": "e89c62a2f6b05f639f1a52be969de36a64b630007dd55f75b9ae77a04ae5a703", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "218d44d43411cb24a6da28d268d7814e7b545893b58827f8c3f55e8f4ce5d60b", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "9ff537ff3a4769d1ec02daa37bd10def92d369ea34fcb2c17385378a3411a5a4", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "d0104d869768eff43c019e4131f89a4a5cc2024bacc2b9d776fbc27bbe466a65", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "82f54bb36ca8a5ffbb8ee8e492a22b9c45d63b6b5f3205c9ee69f7e7bd737378", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "a824a9b78396035a402f49fd1269c1dc80b0ef0e396bdf548dbad40cf6889c04", "v": "{\"winner\": \"tie\"}"}
+{"k": "0c7b640bb6510e9ece47107fedb771bd87b2c04a6288dd3596b3b40d03b4a57c", "v": "{\"winner\": \"tie\"}"}
+{"k": "8483e2f8f9117442316320ec3f3fdefdc86e6979fada7c8d511705d8e05bb702", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "08efc152a8a2132784cb3836450bdb91b43ba5b4ac1b33a9cbb6d845a233c74c", "v": "{\"winner\": \"tie\"}"}
+{"k": "9a36c17655ff73be6739cac7e9a2cf4c1421f6b3d76ff6a9339a56333eecdeb7", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "0149c6d5027179d2682354f3d50e64d3cc6f70b399b8f9cde19967d74367d0af", "v": "{\"winner\": \"tie\"}"}
+{"k": "0f743b922f68bb009a20ac5330906423a5754ef05af02e075adee39157f4b104", "v": "{\"winner\": \"tie\"}"}
+{"k": "5d5570359c9e40c59fc7263b7cfd1472c90a3ec06ef04f4dc9202cd2334dd0ff", "v": "{\"winner\": \"tie\"}"}
+{"k": "c9382180ca7253c0b39ffa511c99ed257f4b79f69cd05b1926b14fbb35af0ce2", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "c6d23e50fdf3dace5de2e387387967bd22b4697dd4313ae7556ef422a005f474", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "62dcd05eabf9021fcaf08bf6a72752c5a9fb892e7f524315b5f4f4daea82fba4", "v": "{\"winner\": \"tie\"}"}
+{"k": "5b85bb8aa1f9c743efd1b4520e00df52ac9c05ca3ad535551623c78fdb36e633", "v": "{\"winner\": \"tie\"}"}
+{"k": "0412f54737f5d4bbb6ff5d7e89b2025d5f5866cef3e8b238a9fcebcf6913538d", "v": "{\"winner\": \"tie\"}"}
+{"k": "0e2774627a7d08a0fca1cc0cfcf29eb34a1d1bb8ead6d13b88074adb6fb86826", "v": "{\"winner\": \"tie\"}"}
+{"k": "fcd956a51526869158b7c6b7f4d9bb9ee374b80856b5ff68dc30bfe98a20076d", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "6c47b8c0eaa2028a7a97ab5147d3487c8688c1f35c22301686a873889258d00a", "v": "{\"winner\": \"tie\"}"}
+{"k": "8427700ffd805efc15b9c9e1ed066eeee23e8398fbcf980b9d5da6914269a71e", "v": "{\"winner\": \"tie\"}"}
+{"k": "607c7a466ac4ec929690dcd02af4ff1860514e59fa84d6f4baec1141128458c7", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "9df77539c26764fbdc9bd2a7bed1a53ae0c7d907a7c73326553d1b9be30dbc0b", "v": "{\"winner\": \"tie\"}"}
+{"k": "7e54c3bf7a957d3f5c20525b9e6122b90102cf40d284e7e361d2d9b325afa2e4", "v": "{\"winner\": \"tie\"}"}
+{"k": "10bd6a6d49c4dc85a5c1fa3015ff9920de531d928a161105b18b623406eb2717", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "48773538154ca5a27f253011892306bf34139985eb3d102c91a7279686bc4bd9", "v": "{\"winner\": \"tie\"}"}
+{"k": "7f565cd2a4cce391af21c0838cfcfd79080644991789911655784f5d4b20da1e", "v": "{\"winner\": \"tie\"}"}
+{"k": "76a600cc33d815bceec67fa2c8ff70d8fc990d8b0a32d183d1a43a9981233e4b", "v": "{\"winner\": \"tie\"}"}
+{"k": "55652e6e77ce6b012ccafa053449959ee4ad79cb16515ad6788cd4994f39192b", "v": "{\"winner\": \"tie\"}"}
+{"k": "e5367a6615d4c0f348a4f8435411045707c275afa8c359c720064dfa8774c098", "v": "{\"winner\": \"tie\"}"}
+{"k": "0faec1fe8751b1a7ef33628b664a8064dd3d45be62ffa97080bf8bf67246e88f", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "c449fa1b70ae820a91dc506069d4461b5487bfbb463f5a6bc81adc40601476f0", "v": "{\"winner\": \"tie\"}"}
+{"k": "c71c85e0be1f0c53aea88d187d0e52c6bbcbe0179263cc0075bb50385deca3ea", "v": "{\"winner\": \"tie\"}"}
+{"k": "9d8250b0b9f4b8e22b240dab3d925a2bed33c8a08d0884aae69ad249aeb4a417", "v": "{\"winner\": \"tie\"}"}
+{"k": "f8e83dd7a3f4705a5658d965fc937ce4eb59d5ae5c6e5b10d351e9a0bab265d0", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "ae481f20a9fc637eb3d0c0c76653f1435b14906ab048b0e2e758883d0bef49e5", "v": "{\"winner\": \"tie\"}"}
+{"k": "e307896cdb48ce8c6111f106a077baff25b5db67477244daeb915ab2d7a77a1f", "v": "{\"winner\": \"tie\"}"}
+{"k": "9c4eb0d73d8cb356a75924f279041e95b4706c6a4a93fdf6e77720ffa8897cf2", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "481afcc502efd6765c63d20043ff5511cce79f05c419b59f477fe4d41bcadf0d", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "badb151a3deecff249119fdc5dc653810aab64ecc805680e75125144bc6f269e", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "31ecd37debc0e77fdda05aef8250a4a525c9fe119a447bf320a05f01b57fcf5e", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "281601a6a51baf20f7a9cef6970970c55496d18f4a46cb585d717cfeecab5c6c", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "16f661cbfdc09bbc02a5a95da5850eb78bf12ae7eabc72c07acb342b5db062b3", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "8d93dc07ccfb9185932b02a6727487867b9e2dfa1e1e7eaf3604d4191437c355", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "2a212e2976690ce4c0b13ad2977b3348594771449de4cb2743acc845dff8a933", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "aecbc304a2f2c36cddba6810fa2a044af424838c2e2e1ea1a2fba7fa6ea74d8c", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "6ba329c9dbcd4b05748200bd71901e6d87525b0b83c2ffde006462a4025bfc0d", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "5d4b3eedf1b0d17ce12b9dc2a16d73135ef3f03be5902b2e325432332803b0f9", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "a66f56f023e46ecf4b807ab074142454c3abb33a20af2e9adbed4d856443e85e", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "645fcff4701eacf6380d95a660b6fe75cbeba25a962f9b4ed2f1c08bbd6ec8ee", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "8bd3b3eddcd41aaf7a3096e2674b8f59a93dbd1489bd23357c1cd7ecb3eae444", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "4da1e8c35791d95f29e306350a34d6070da6d10fdc5ef4825f052fbfa491963e", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "932c7de167f154cc6286f7229b84e5a2bfb5914e59867f3a4068368ca2f05d66", "v": "{\"winner\": \"A\"}"}
+{"k": "d9f556f3b155577fa9d4d6a5f1324987d3baf5f3157de53385dab43f78f7593a", "v": "{\"winner\": \"A\"}"}
+{"k": "b946cf38522161ac6b17b8280a6f7eea13bfaeb4cfd02838208003a85f668048", "v": "{\"winner\": \"A\"}"}
+{"k": "d0f589f874dc60b027f586527608e815d67e2fd703eff34b7c18925d4f1d4160", "v": "{\"winner\": \"tie\"}"}
+{"k": "f4c05d27f20655185e2e1241ab555906bc994985f8641c0564b13c2d47bd7237", "v": "{\"winner\": \"A\"}"}
+{"k": "d7cf334cbedbc11ddf4fc251e06daba5979c8e1c944ba719c9e6370e42352ade", "v": "{\"winner\": \"A\"}"}
+{"k": "33a824f72ad084399a86a425f3b8f74a42b967b4d52951a1007e4bec2029ed47", "v": "{\"winner\": \"A\"}"}
+{"k": "229bb6ccc1621259dec0bfee4fd8801cd77424bc8791ca436b1640692291b943", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "d7425e4d96cf2faab754fe083ffa38958c5902cd64a5d1a059a698c6e55405bc", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "19ffa2664243cd34f6afb9412ffe6c620c77efe6597e9e82bbeb34b53d3b88fa", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 3,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "fcc79be770da86747735d6a9767ac205dd3c92b782d32cbe1ddabcab91cb75d9", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 3,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "26dac51cb508d90df111d96e66dd23850643d4d2731e5be562fa137f4323dc2d", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "8780e1788b868880c2eda8f125034a845d978e21d525621f8b892050e50fb8f6", "v": "{\n  \"score\": 3,\n  \"relevance\": 5,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "f3fa878af046d4aeb7cf0bf9697d2258ac152f5b692cef9227c1b86f501ee0b1", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "950bc472e141cf9626f8accf0903686ef5a3bbba6681798e738f844e72b42832", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "0e88709e5ba722a7f7a9d8780bbff8e08ece53b1c1ad2580c4f60ff186a2e186", "v": "{\n  \"score\": 3,\n  \"relevance\": 5,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "16637d76273dd678ae111b01fb34467c55f7daced7877ebce82becfa38ca932c", "v": "{\n  \"score\": 2,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "37f0f7cc622a659d2d781e8500557729fb7d835ae718f474b0135a74d94c17b3", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "74b3ffe26c3a11b0dca9fe2d65676186a5c161094982e7a6806cd24407c5f8e1", "v": "{\n  \"score\": 3,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "5d8c52207ba445677142e627ab358411f43a20c966651abd933071cc6c0849c9", "v": "{\n  \"score\": 3,\n  \"relevance\": 5,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "6ae2f9581c96addc95410248fe6f97bb7b3c6c7bfd02c98ae71052ccaed1fc40", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "2edc5d941fc1ee8d9599b092447202152f6480eacad76d60ff649e0eba95069f", "v": "{\n  \"score\": 3,\n  \"relevance\": 5,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "a2d9c840bc0e1e32b6b851638284b803019070044ec59779422960daeba130ed", "v": "{\n  \"score\": 3,\n  \"relevance\": 5,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 3\n}"}
+{"k": "a2bd393ce40ec5d0842bd848ee930b85a0c14a6fb220c98fba2314d2a1f19fa4", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "face7966568f06238e9aabcabf82ffe9717f747f807963a98d2ad86bf0fe4a8c", "v": "{\"winner\": \"tie\"}"}
+{"k": "4fa9fddc538d3b546f783ea72f1640d1ba20ebca55c6862d389097286bc76386", "v": "{\"winner\": \"tie\"}"}
+{"k": "b359dd31e3e0e03f91b23b8ef952e888df25d5a8ffa270dadfc5e2fdca9a63a1", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "380d574cd8c44775312cfd7551f95d46ca4d721589a09579b51abf9ce847aa9d", "v": "{\"winner\": \"B\"}"}
+{"k": "bef01082132daefa7427150c3606ea4e1337490f7102fd8e2c095419780ebecb", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "9f2aa342aeccf1196606588fa523a4d9f76b3caf8b7fb270f5b998d47e922930", "v": "{\"winner\": \"tie\"}"}
+{"k": "08d3131bdfbda406e2cb1193aa590171e9081e450681561ee9613e8044d882c9", "v": "{\"winner\": \"tie\"}"}
+{"k": "5eedc1e05076c8d82b3dc5a1b69132fd2c3cd77c044112e5eeeb9af6c35ac73d", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "cc6778a3a8e96ab46d52da6736e6ca0a382c75cd58091f89a03d2ffb5aa687b9", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "e690d58acad199e885f9ef84557437f2337e2ec1d0483ce96bd0515ecdce15ea", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "c3b09e0618bab67dc38c37933fb825a29c00b636413b89a38cd5ce64414210e0", "v": "{\"score\": 4, \"relevance\": 4, \"factuality\": 4, \"completeness\": 3, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "749b3fe73a5a05ce7e92e65b629bc68d08b1d93cf5d0414ffda7e37f91e7eb98", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "5b787e635976f0c3e2752f3163c13445a2b3f8d0e346ced8218ff854268a030a", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "6b164d7410870272b423378900b265134d0cacb9af59f36c337e5931f9cb00ce", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "09c453451f11c16e5fd4f0b605037ff5c4a45d9e1a8b28d1a7ee0eec2f3ca051", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "947d0bad5212f4cd77d9924f97b830c80d02d099a7b05a2a477ce477dd6b169f", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "5aedb745b0d42187839636af059af331c3786afe056fadf59bba04a84deda516", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "350cecc7047f6d3da6dfe45511fa7dfc05cff3aa5ae279057adceb74bebc827b", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 3\n}"}
+{"k": "a16bb8a8a689b1c6ab99fd6ebbd882bb10ec718bf1a1e113da4f77ef220f0262", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "72d1a236173e48ed32af8ba783b42a1d56a75eea311b4e2fe20465ecff0da165", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "7878819ac7ad6a7bac020102d9645647505b5411f3c983faeae65089d5e23520", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 1\n}"}
+{"k": "5be972adf13b89cabd0a9465ed0d82b6019f6b7504ca7722d022b4c8f691f8d1", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 1\n}"}
+{"k": "7ee7bd8b6381eecffd78b14711c40612e6ce0d9af7bb6f2233ffda6604385ea2", "v": "{\"winner\": \"tie\"}"}
+{"k": "4c276817c5ed9c70e4b0be30702dc5a50f476d8428989c089794d1d6c3ba73a8", "v": "{\"winner\": \"tie\"}"}
+{"k": "d4308dbde6b596df917ee3d4c19be266fdb3b29186072157c4e56863ef78d829", "v": "{\"winner\": \"tie\"}"}
+{"k": "a040dbcd4d93fbaf7c6905a55c86189feb727840d31b5208a9d10cfc57a5970b", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "344ed4f0fa8d403e2aad37cc7c956a262f77918c71d152dee602b2b4c8077e2e", "v": "{\"winner\": \"tie\"}"}
+{"k": "9d5d096016ac18cf4fabee9c633ee40126dce6bdb6affb5242e0da1981124bd4", "v": "{\"winner\": \"tie\"}"}
+{"k": "c9b26704194514c50eac5743df12a67a96a9b06d51e06aaa1ffe139221f07ac2", "v": "{\"winner\": \"tie\"}"}
+{"k": "9745e5f32b8556dfb64cf7c7a4d3ddc496c0e59c72243bcd69caade29f33fc1d", "v": "{\"winner\": \"tie\"}"}
+{"k": "88a7581947d0a8dcf4035a61196b923122f8e7aac54bf9693ceb7694f967865c", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "6d8e8c1a33db54be474cf0035784b31d61dde0d9e12684fdd279740a06507d70", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "8b2c88379e51c253888b43b843080d018049dc58ac8eafad75fe0913dc4a7a49", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "4be68ca75fc2f6724bd01f7969afb4a48cc1f113530fee82aa069d1099c4a9f6", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "cf48c6c7a27edf177624a488a1ffb66a7c1da4fbd493c1315edd3d3d1c1393f7", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "c623d2ef67e6a59b045a14d2da9e7d2da1648a7723f440a0bc132213f86c50ad", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "d74f70d0e6c2292780822c676bbadbd71debe5d3edfd7ac48bcfe0583c795748", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "32b67b68240b8fcb77e4034bb351dfff6e3663c66fd5168b087a0f4760ef6535", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "d6e57666bff8601cf82aca31ece7ce1e329487fbdf55bd0fddf597679c7702d3", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "2e74429a9c171b72e59d833f9f769cee9d264541ad8b1bc30f2b10bfa67ca063", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "cd718366466bede5c298854c66930e349cd07e264ba5aecd2cfd876a14f32da9", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "ef23789695d6eedbbf125d6ebc335a21e3f9225c59853e95263b4bdf9469a1ed", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "f6dfc6eaaf5979433b94cd0dc8bb401340e8082e7e0e5c664ab8d287c128fd6e", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "eaee9b0c434720d3aebe900a206c8d801acf6e3657017121546d710caaf9eecb", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "7412946ae9f133d0c8d0dc81b2158e4218d69cbd5770cc93a070c378cf81d771", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 2\n}"}
+{"k": "3f7020a20b6b7850c198620f4c0d0d50bfe2016246a33b7d6f71888a1f295a06", "v": "{\"winner\": \"tie\"}"}
+{"k": "0b35db7c0cd0f92a77284822cab35671a0f188d31ac548aea8456b126cf47309", "v": "{\"winner\": \"tie\"}"}
+{"k": "baf0acd2487382655d10f20e2a1c683742be1026749468c70285c7236b20617b", "v": "{\"winner\": \"tie\"}"}
+{"k": "dade699978b20eb4487c9abc5a75eb7269584f4faf59623643989d3daf68620b", "v": "{\"winner\": \"tie\"}"}
+{"k": "9d7b50e5f8ac624975657296a24b08febfa10729801bd127b6a23ba5a8f69d03", "v": "{\"winner\": \"B\"}"}
+{"k": "7523a6974678069a40c4dd6dac9ad4604ee14dbdf9b6ecc5986034a93d891c03", "v": "{\"winner\": \"tie\"}"}
+{"k": "6f12bd4b705b7befaa7c1ee523662736092b8ff04eed81f754ac5df4ec2df253", "v": "{\"winner\": \"A\"}"}
+{"k": "dcf6caae0c03add45d8866792ce8c07b6586d3cdb4c3810b1bb819cfd95ba82a", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "0cb243371d6bd044669e0d5fc11410a434118e363520b629e179e90bceec6229", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "16c8a4cdc0fc9ee61f7bedf638b9a88201a96207990ccfa912bcb2e202e760fa", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "7e0aba74bdb6f2eadf5d1bd974ef71050010920ad51e5d6523ff88ae4f8c4d14", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "3eaa451c96199e09811d2f2c226b4266079e97c7049ae4244514dc541baf66b4", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "b27c04c0eceb47ea899ad68e64b92131ceb5abb5855730b61e01996d1812baef", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "49fbfb608219cca7dd8d4abbe6760e8d697d6556612bb0c3f28b0acb8c5effb5", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "319f5209a0a21f22e2181b16e70683aaffcd7eb4cbf25da84fc4ed556f131bc1", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "091fa49d69a499d25861eb0fe5015baf03231d9ba5b626ffd07859bd7b8a04ae", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "27a218b07ad9d7e495c94ebd52538350250c204f94e4f7b9cc386ff5d18e676a", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "c0a436f3762302b0b24eec7e940e2d411c7eb2741dee8ff64eedc4899c4e3668", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "faa838e81d9cf93fc7b304aeb376908f8d855e70f49e7c7ff64fc42fdde28c70", "v": "{\n  \"score\": 1,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "154f95456b61c76cbe25f45d53147354f98ed984bf12b3a8ecffadea63cb42bf", "v": "{\"score\": 1, \"relevance\": 2, \"factuality\": 1, \"completeness\": 1, \"coherence\": 3, \"fluency\": 3}"}
+{"k": "78c6fa9e23708884eac901e11442cb044de292afabed3ca01ba09a850122ff9a", "v": "{\"score\": 4, \"relevance\": 5, \"factuality\": 5, \"completeness\": 4, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "b7a4f777d86e22156b47f49f5721c7a413431200b118971e8d3e8798b745cc84", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "af4a1dcd8d2f80c69bb9c0ed530163ea645a3e4f90edf9c93a1d6f9f2509b6db", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "6331d68a13b356a35fcf141c8cdbdce6f43aa7cf1cd595e623072d0c5c760369", "v": "{\"winner\": \"tie\"}"}
+{"k": "da009dd5e8937f44e514a6e69315515c0ea5fa00bc281aa26014a6500e07c185", "v": "{\"winner\": \"tie\"}"}
+{"k": "304d573934f4361aac467c2432c7b17c12f3de421ac060fb44fa82e47bf9a96c", "v": "{\"winner\": \"tie\"}"}
+{"k": "b2261703d6d5268e0b6879c7df64efeecedd399023e492bf277e923779dabc3e", "v": "{\"winner\": \"tie\"}"}
+{"k": "78140f436e037b45c088fd6efe4421196c1377bc319229a392402fdd0ab6548b", "v": "{\"winner\": \"tie\"}"}
+{"k": "806059eaf8a3fedaad85248c8818435efc963eda04575beb74db6b45c77ccd4a", "v": "{\"winner\": \"tie\"}"}
+{"k": "24b600ee1d5284b1bc00c8137ba170803e70329777e25a28289de4a6790a3ff7", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "fa40ff0efa371061d2d5c34e0bd23da2460baf096a1010ff1e4dfb1c98a86669", "v": "{\"winner\": \"tie\"}"}
+{"k": "3d7d38e92f0acc1fbfa9d56ac1ecd945a8cb4e5ffdc3597d6a20b1a457510d3e", "v": "{\"score\": 2, \"relevance\": 3, \"factuality\": 1, \"completeness\": 2, \"coherence\": 4, \"fluency\": 4}"}
+{"k": "59f3ec0ff7803f3adf6f0b99cf22208d210f0003de0eef51174cf7882e391c3a", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "7d36c4bbaee0876e54e926eed7a1aee7bca7e95ccb69fbb24ee021c2e0a005f3", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "8fd7d78078437e66914be365e19c0748cc2a13ce262894d9d3471b19d8e6abfa", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "9d250b3a40f3229580ada0486e138324ca0794320788afd8568e1e7e918f11f7", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "ba4b390cf1e0e139b3e29b0fa21a076575c983ee0315abea631626cdfc18d2f6", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "1accdbcc5b84ad2fc1061a169e795106038a074192fc5630e97c043b8f92ea77", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "d9fca080769a4df973349a0907729b83cfe94604c660ef7d8f33c9de277a49cd", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "dc98f48a2713eda7dd951c9d50648f6f3532eab82ba24ee60ed835f762543112", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "4df97bafe8e518b192dbafca6b9fd060e733f46dcb6f65eac4a817879855dd24", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "fa7c2f44a97cc5f794818f2b84393cc745b22b685d0f0addf47e4c2d9798128e", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "d580817239c0af1d30bfbd56a9ff753da9ede5392e689df01fae9d5a8dcaf0db", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "1c8dcbae4630ddad71027efee7548f1ca4a73ab067a59b6422f0ddda0c6e6468", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "a092da007a35a46d9af1b852245ac8d706e240612380c29224e3d4e769aff0ce", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 2\n}"}
+{"k": "5ecf53b010a9be3e6f97f39bfcb75ee48cff22c943dc5833a1d13158810f302c", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 2\n}"}
+{"k": "b454a64bc96f46be7c43bf2a1a262fb6befb91650baa890c372bc5d98caf5a03", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "64fa16d6841caa23b8717266a76c618a7af790612284f02ef4e2287bb081e16a", "v": "{\"winner\": \"tie\"}"}
+{"k": "044665353b2a869203678f2fd27341269ee9b3b30c684bad835ce419633bc758", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "b779668bf20f39cd1818fb55fb8741dc7b573e8793d5f40026da9b02dd1c960b", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "61b5e33460fc65fdd543ea7882da92ab3d2accf296525534fd8504f901ac1932", "v": "{\"winner\": \"tie\"}"}
+{"k": "a431ac88a73122da0b5e79aa064d25f11f4e447fc5734f81339221cf4a68c526", "v": "{\"winner\": \"tie\"}"}
+{"k": "a20f2610f6d65ad6831f2ff1fab365f63de5e354ba67ac9a1d37d475f78b179d", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "576f61b6500c1e78e468cc29d77840f3bf37993a1f990a4ebe153a1107e7c358", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "4a5e54696f2f762b86c2b3f5568fb6904381375a82a7dfc7ccb7b409c4fa6b1d", "v": "{\"score\": 5, \"relevance\": 5, \"factuality\": 5, \"completeness\": 5, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "48a6c22d83ba68e604befe66b065a6728cddb119add368be2d846decc42f3f74", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "9f873c1b1330c718a51ed76e1509f968c725e31241eba3a5f3609ff6cd01d54d", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "04dd9fff2bf9bdb1c6fd1dbdaee124b3f4938bd9428de907ed4159f3812a2404", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "e05baf68debb02ddc687ac98762012215734d4fb4e6408ca55325416522ec589", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "c61b7ba249dfdf44d27969d3f16a809b3ae0c8a1eebbcfc712f9ddb666b050dc", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "a82c2d2ae4822c8753cfaa3a855b66eca5b24f205a9d6474365a24f31bac2e91", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "eb7133ef62ad7dbdd00dabce5deec6a3d6857247dd337fa88e95c0197250882d", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "116fd6965941d78db85ce045a8eac78f93656aeda02bb6ff3bd767e52ccad382", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "b60f4cf4866eb6b398e0878a8f8707e1b5d66e5fcd94228dd4506460110ef142", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "058f9c96996998a80b73f371ff4994bce169680647e21d6aef607e56b7047000", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "0986a50a474f5a86f648f55a872eb2facf253ce9823e22da0077131287a05a91", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "bd40f83490100df94571b7c2f5d67390d1320f538026c76af68657f08ee8bcaa", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "abeafc35497ff25b29785dc445598e6b86fd48872530d5027dfad1a7a1cacea4", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "c8a6df0fb338c96a339d359815139af6e7cc29b78b99dcc26dc92d1631e4701a", "v": "{\n  \"score\": 1,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "234dfb8a889f083e38b67222f156194d463ea28c5a42ff20f6e0c2808b5aec72", "v": "{\"winner\": \"A\"}"}
+{"k": "361e46a5971f97ace3651e1034e07a0abc95ac114e218a1dd10efe39bbc3b1e7", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "2a6bd9dce341f1b3c3acd3385e61ed638366d3508e19a711a1b61cb0bfda3724", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "5cf3c5f40b2c5381d2150e5027871ba94d22eca1877dc292019601dacaea2b1c", "v": "{\"winner\": \"tie\"}"}
+{"k": "9b85fdc4a00aa2f30cc59a970fa776a021c4bafb1216d585e7a82f3e4be43f68", "v": "{\"winner\": \"A\"}"}
+{"k": "c54df8f018b343d935afff0e9db4425ab677583c261089256680cd2604bbb6c0", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "718766333323c6c957b9182381a01fabd6ff33ff4c5f2f6f7e00d7ccf8364d3d", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "09502054b2e81864b598e4085279d91169ab713556bc936acc0735e5529cb8d5", "v": "{\"winner\": \"tie\"}"}
+{"k": "df4a16356e53b58627818c6b9c37a9382e4dd43bcf267d681bf64a1eb08c0856", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "79c95b851fe2f4bfd8b1e8598895956ebb5bf3140b6416e1098c284f48deb8e6", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "8c143ee1d03f56dda66cbb8e038f4764af86475d0f0d99a93f655d5e4e9287d4", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 2,\n  \"fluency\": 4\n}"}
+{"k": "975c9ef4ca08a199298eda775af65b79a18283d99f87036b383cd74f9c8439b2", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "728276bdeed44abcb85a4306e3908ee453c4a4cfe91d44c2fae223952c3f47fe", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "e62be3e1bfd5c199d5b0d37931e894c50d3232438daa90348097b24e36a2bea9", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "35a159bbd9bacfd0cb728da3e7ede915ef4d5066cfa79da1e2a15c3d6aa1b458", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "6c0674d125703b3a14f460377072796093ddc55b2def88c15a3eaf55be52c6d4", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "7bc08ffd68386261653d6cc5254eb3072c0485f96ee1363937deb597e01a6e94", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 1,\n  \"fluency\": 3\n}"}
+{"k": "6feaff40818c80940c5e885dbbf6fed2922950154061d6adee172dbfebfc4fa7", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "96836b031913f60a60f3353848dfbb907e1a5215209c8d3f2ebd7b56d005b754", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "2b52fca56cfff8cf49b41984bff17cefebe2d612d7a0f8e70f4cfd34e1af1e59", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "b0f8e560f2577ce509c67f2e3fa989d2bf562b0b0076668cf0d9128b4dc8f9c4", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "59748c657c19d86e7b14ee57468d1d67c85cc9a83dd06383342f2b5f6c4fff2b", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "0f6e3dc3784a95fb22f9feedef195f064ee88d5f3aa29d74b33f824e24383f38", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "1f884ca324445cb106ff9f19979514afc7413fae64db3a645b0695b52554fb7f", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "77778118da8fd9052b6be4b089d8ee3a28ae40222afb515f721dc83c716a50c1", "v": "{\"winner\": \"tie\"}"}
+{"k": "cbdc93d694aff7f9e67a91287e6259cf65fca9460f37237c5592488eb22167c1", "v": "{\"winner\": \"tie\"}"}
+{"k": "55959e6b1b9de86e6b7cbd721ce509fbdc3d94fa4e345bae1e6ac048d8a5092c", "v": "{\"winner\": \"tie\"}"}
+{"k": "195ecdefdee9f44369017962cdcf9799ee678bcca63bad5e1fc0dc6d51a1d09e", "v": "{\"winner\": \"B\"}"}
+{"k": "72cccd13b65cdc3ca00369434d120584fa54cbfb70fb5f3475e0d554c77dab3e", "v": "{\"winner\": \"A\"}"}
+{"k": "182f7673baae361c899a96dba3f19cb121ba67af67d49f8b320a4c6d3c79512b", "v": "{\"winner\": \"A\"}"}
+{"k": "94f6c222445230c80266e1c5a68a5ca944f25811ced2a5a0be3275c8a65ee4c6", "v": "{\"winner\": \"tie\"}"}
+{"k": "8c9712a5b35b9f425e2a49e1293dc4e25667ec7c091554cd6f531694c7d016ec", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "62518a9c10b20309e9dc6bd983e42809d6a27c5caf18975f310b8aec7830b177", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 4\n}"}
+{"k": "97fc5d7b6b83994e0e0e379da6d8848f75a9c4a9e19971b5cf9be6b03ef52806", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "748ca7d4f297aa20ed7cdfd808e1c0e46756711b08dd82d10f534900c9073771", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "c9c5754f7b2b837b328480747bead5f4f92670a6377f3c3f437584139c7764cb", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "9b9d57df7fa2cc2d8806dfedcd3976b17dd8b17d66b523cf8b51e8506a88ee40", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 2\n}"}
+{"k": "40c3e70e9f4d78cee51f27c214b26fcd7b1a290a25f71c7b00b1dc95f7a2aa59", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "dd359e581f936a428dbc07062094afabc9b3d42d562c4ac90cc99921579065d5", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "40b243211e4f728d7971596c9cadf752d8e0fa6793cb2925b409c234804d658b", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "0b81d8f79140bf3c90601d37b804d07e5f4dd0046edf5f704f12752db0fd04b3", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "4d4b4e50e8e424da5cef59930c6c8aa19278563b1cd0055e9d9f4bedaacf470f", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "2a882281a761e5ed6756a8e57e82a67c97b12f32d1b465560c75d72cb4980487", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "ee06585f6f960125f2dd774f49bf2c739a7ac57aca3c147d3ac47ad0c4be1ee4", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "a0759a6f785cfd36d5fd21b98111ac40e01eff0803b57637b8776876f39df219", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "b41058fa5e137050477db58791a70b992b53c3943903e82d7932ff5f55407ff1", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "6f58775c87ce4a2c06b02a0b02f3eb8ca0235668a507ae6a5a86c256f6b1803d", "v": "{\"winner\": \"tie\"}"}
+{"k": "a0a069b0e86197d4b07e46b7f8ff8a9fd23922922a3c83cd176997aecfde305e", "v": "{\"winner\": \"tie\"}"}
+{"k": "77d4faa9e8301f89c96349afc84c216d022f54e62199795be10dbc69a3e40999", "v": "{\"winner\": \"tie\"}"}
+{"k": "7db5ae134d13f6134058b673b88c72e3941ad89d7c182b573b9f54165f12884c", "v": "{\"winner\": \"tie\"}"}
+{"k": "f7d7f5b02b3b70b4c5cf057d3b1f3f19089355f51886fb1d8f7b8e97ab8f5ca3", "v": "{\"winner\": \"tie\"}"}
+{"k": "881e3283341f944ae03cb3decf2fe4ed6bf2f8c53b9153de11849f4a3943a987", "v": "{\"winner\": \"tie\"}"}
+{"k": "1f1e8f22432178b763cff87feaf566e2e5e51b192ebb2b99bee939e123431b5a", "v": "{\"winner\": \"tie\"}"}
+{"k": "24bf7e63209d187ac475d5138496019b17fa64f290ad5f971dc20ec247adc587", "v": "{\"winner\": \"tie\"}"}
+{"k": "b7cb104e104125dd8f8ff94283556908f041c866bb34dcb52be40b426929380f", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "795e2c47ed928681cff1deb063821a1d7d52a26b8615d5f9239a12a4b5a67e7a", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "93dd555f86c446634c1977625a5f56a4859fa86ac3aa4f5ded37ce3b603fe013", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "56e8f9857391876f3395d3adf1ea414dcbec1aa6519f172e69fe9dc415b9fcb4", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "3b6a2dbbdbaf82a64dde4d1e952df26e0a0a207fa4420c1ef2ca35eeda3dbb49", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "86cb9ca726debb3526f074ff5cd38535927b2563a1c6b8bf8f101ed6cc03eba4", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "ac30fa8d688882b666f3ed8acffde827f9c3993b217b0c9aa8f8765c341db2b6", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "f9046315e147f07ec55fe212392fdb40f9bfefa507ce1b02b7db77b9a3821a6e", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "783612c68d399dd1783f8e8c8788787d4f02e47a808bf7ab731079d88a663424", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "721a07875b95309c4cac300772bf6c1acf88bd55d895d4891e0e7104a9a46358", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "4317d26a2546f393173e39f76e4cd855ffde3dc5826c0dd1f8e07ba95489eb30", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "954695df366bf7b18cb38b294367625511bb0039971891ac3b3f152db8b9ff50", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "ae985ee081b143352a1ba6aa68185415e9ac446855f21fa51d3dea23978f80e8", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "8bdbe467661ca8e0750ed4bd0705596cf4f5e1d25b90682ab2ddaa48be71e4c0", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "c0207d8877c0b2d707a90268a6bc32693f0b1882a7f4a57ea836acb81a441bf4", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 1\n}"}
+{"k": "51ac239ab6e34f22373c5ba4bb9945fb7d31916a5f0fd6fed06e066599f4b82a", "v": "{\"winner\": \"tie\"}"}
+{"k": "6889b55197aacc4c863eb3fdbb3929150431ef40a7c9c65610d58939cf2f24cf", "v": "{\"winner\": \"tie\"}"}
+{"k": "73f59adcfd2c677ee5246f4bb29c878bb59d676160089061fc7784861e93c3db", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "41de0ae35434467e8abc8a583ff31731cc92b752f98d3b6936b83727730f9b84", "v": "{\"winner\": \"B\"}"}
+{"k": "858b4e4185c871cfb50b8a54f1989cdf4843c848c423709d391e12582fa58ab9", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "d510c0591bad680d16566b874c758f245ca4c2ebc3fbeeb111edc0f19fa50007", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "c635eedf2688f3818350bd14478a8143ad58c88e65de5dc24133d984fc8878a3", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "e471714e5f4affeb0a88d71960b182453e9b9ac2d36c5a7a602e804c65a6714f", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "f8d1f20003378b91cf7c15b75a01c2be838d617e677ba4ecad5e30fe97ef4d4c", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "a6bb138cc9f8af33641a84cd7471686357a9ba5f6b2d261605ba4f345c92b1b8", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "d452dcdeb05a524c35b84d6f47db5ff3747437c7c712e8d579f1c4d5151c1a65", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "a259ec65e1c5688d187706171b08150f6b4db1a4fd0fcdb45684113bf2a22d8d", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "faf8d4e905d9d69b81666abe14fbd20d462e0e809565e70ed75695136f587f55", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "b81da5281335594d223115dddfcc88c3a0e7464c70d7614b8eac390c884f99cd", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "39eb601f122b83f6583295bae731e4ff99619824b36f711765e081b818721a42", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "9f66a270ad57b109736b8578b5c866a258885811776df4c369e754dcbf455d39", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "15bf43997c20ef0b41b6516be59ad9b9977a1bdb36eaf402302a089117ceae1c", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "0b292eccd300c1eb4d02513ba839c426d072858b8462a0fa79a31e49497caf31", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "0b4953107dfb1ca8942e6d2adffcf290654129915da9983595103c28303231d4", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "9b4e34ae1eb57a473f36952012fbc4845679e223eb927b1fa80fbc124d820000", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "efe7f1ff1a6bb8b6bf87cc69b425ce62eac769aafb6bae38770518fb727bec2a", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "29d0b6596b91a4b8805a50933f5b8d20bcc77eeeedc563cf4353cea513aafbc3", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "46c8ae8eabf7bd8eb183496b0f13c5b847649e4fb556fb84b216ec6ad3e2093c", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "c2fb2eb3014388737ec4a14937f918de25f3b07c13fffdefb69605f0cb9b1de2", "v": "{\"winner\": \"tie\"}"}
+{"k": "926e260a012b043972b56834dd77be0f0c26b95e97be9bdd84e95eb2aa3a800d", "v": "{\"winner\": \"tie\"}"}
+{"k": "e5ac93085a7b928713532dd8ee2a7070aa8429470c4263af5fc475af19b4c4ef", "v": "{\"winner\": \"tie\"}"}
+{"k": "8e0c46874678a000199c28c49e052724ff62dc30d5b99278be00fc7464e7f061", "v": "{\"winner\": \"tie\"}"}
+{"k": "34fad2cf030f9e5090fdadde4de2a8bb4fc328fb8d0c1616ff7263faf077d4d5", "v": "{\"winner\": \"tie\"}"}
+{"k": "b75395d7432675fe914930a993d0fba4c882946641e2a77c57c7b1524aded2e8", "v": "{\"winner\": \"tie\"}"}
+{"k": "c18313b741aced35dcec1d7997484214e244712641d6b7eefbf03070221a3cfd", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "40bdd63ffe0e8d490b5e9edb6025921224f3115e749e16c9a98a2cdccad935c7", "v": "{\"winner\": \"tie\"}"}
+{"k": "84ef5cd614b5d6b5ed0e7e841c280dd6790c04981b41ffca9db140ede273b012", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "7efb83be3236b10a2503a31f47e25ee98c8bc83fe47439acedbaf4761b91dfeb", "v": "{\n  \"score\": 1,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 4\n}"}
+{"k": "502d83a6e8d9f51acaeb046c728beb6a413492877653c521791f0474b4d1e4c2", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "ce74a9f45907626ca59548cbc9c7ce4bc87f05852391b3b7bfbd9158cc715558", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "3aff92199a33d58f1e38d5cb0339707ea13372542d005fd6d77ba5c97eddbd9d", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "bb9415c44dc789c23e4630f629a85e5c89276941c5508b6064f10a5c6e55dfa7", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "b49fcbf5763b52aba1aa9f73ab76e0d313c091ae082d41ca864638de5b3e6973", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "6f0fc1d5a0ebc9db1e2a79b902f78f062fed015aa3977ec72ce2460c6cfeb9ea", "v": "{\n  \"score\": 2,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "906ae8a85c40d46ed3613ad456c3123045e513059b3be4cea5a59f9705e108f7", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "73f691074e6f553fc716bf9d3889d0e6703461536d39d08a41967c96fdb371d5", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "0039a063da110df0111e3659f626744dfaa9337b86962710d53adc9dc6223c2c", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "f64e93c2f64b4e7ec4e300932cb748b9fcbd9d2a8d7f584239bb03f1226f7781", "v": "{\n  \"score\": 2,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "186f16e2353e41943b5c992a645f9906a837f7e4095b1775e634b4c0e12033b4", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "072a87e43128e6e87dbb314cde855debed087f44edecde69bc5286ccd9130865", "v": "{\n  \"score\": 2,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "8dead61507bfb53294937b4ca7a7d68d0c324bb6beb167a07fe71d381d28493f", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "6042c09e81e45b7c6a1153d2abb115a9b56f63473aff97a1f50c0eface1252c3", "v": "{\"winner\": \"tie\"}"}
+{"k": "55c7490f4c1f215878e447e197e23ccd140b7c0cccc060a9dff90551347b7aaa", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "85a4fb379e1ac27cb8b2cddd405e26c86203d205cae7a62181874ad45ce568f7", "v": "{\"winner\": \"tie\"}"}
+{"k": "f586c125e696c94d0431a7d8b00b7e29aa5ad1322513b29365098a2d92310d03", "v": "{\"winner\": \"tie\"}"}
+{"k": "b60fbcf7be557a6ba261877ea759d4a89eaabfd044fc9e026e9c47ba95876434", "v": "{\"winner\": \"tie\"}"}
+{"k": "2e34ef4fa6c7b7514e281b4de8b3c6bb728d2188c5d2c54e01bfcb04486fc2a8", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "044d3c2898975c3e8092e656d9a08b9f9d966b929ea3ac26937cf08004531059", "v": "{\"winner\": \"A\"}"}
+{"k": "ccd12b7de1f7f89e9b1ffa43e891344796d17a7efff9d6d39237d2bb53a32a03", "v": "{\"winner\": \"tie\"}"}
+{"k": "750e11ec4c67794b52a2ef99cfb67afb8adf01b9cd5f79b78c4f4b3de0944a1b", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "b3af2f038e7559125f2ee22210a0ad34e8f7124381f743c563e724bb53b2bce4", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "9c7b07bf1b0195f5b5f7fb75f06ffb4750e723160869fb901d07491ec51a2d7a", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "9c5eea65b52657316c8b951af5342b8ce858c51466c67ab8ac1c5a267e020032", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 3,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "443523b940f8b57d9a60c5b34d180ccf5d92e4b097b34171aeb6bed1fab728e7", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "534463f3e82a7fcf91be285889112097b910bee266f10167da111ca0d4a55f31", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "bdeb3cfa1de28cc614a19a28a962bab1e48403fc6e60525dd713b3a87b6c1baf", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 3,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "9355f86900857dcec0f42458e74cc00b629120acce55577df20f174a05051c36", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 2\n}"}
+{"k": "24f3b4766d6322dad393c4b9f2d7e0ecf02d698a778292da981fd537deb000d4", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "b70e69c41a202e5fdcf9fa777e2a5625705dbc954de5051e1a733da2189d7c60", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 3,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "b6f3b957ab9d36224138b16257eb6e570d61e921e59a84e5fdf27b08e03cb224", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "d2ea9ecc4228eba020dd7f585a9908d777ee5ecbde61ae14a3afe0bc2bfefec7", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "6af92ecacf47726e068d814ccb938fa56f60a39ccdcf701dd873ccebf1592dca", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 2,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "84892df94cd66f6fe2a554f141314a09416df6dd5aaf0fa2b8be21c3156890cf", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 1\n}"}
+{"k": "5c4492e29bb6b5b05eb8982d25e45ccb2b8373d733ec04d998644c781fc92782", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 2\n}"}
+{"k": "103d21febef008eaef1cc6283301ed11a5a14b964c5431fec5a2eead97a9304d", "v": "{\"winner\": \"A\"}"}
+{"k": "18afa354026842284b058dfc81e0dd37a02ad2d55cad862ae1ccca38edd16084", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "dc34b47f6d409b05b6be4c094691f709c522c8c52dbf9d5859a9d8099074c11e", "v": "{\"winner\": \"B\"}"}
+{"k": "93c2e775e8623c69a9b1dc21cac38b00ce652fcb9885ef3b2bde7584b1175ffc", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "ab10c90fbb6bac2c5f033a9389b5f443cd9def26039092d0e948bdc9b868de04", "v": "{\"winner\": \"A\"}"}
+{"k": "9e30a1222d0011a9274d452611983c4c2db4b77995ede71696cbb25eb56d5479", "v": "{\"winner\": \"B\"}"}
+{"k": "812fb4efad1ebaa767e7848e05ca85801fa608ee609d6f01dba1d8dc74c176ca", "v": "{\"winner\": \"B\"}"}
+{"k": "61329abde39712fa4a3360212fbd7a73166b80140caeae1d20289fde8945bdb0", "v": "{\"winner\": \"A\"}"}
+{"k": "5402f07ed0927de9c8dd5bb4dce189f1c8de7d4cb29d2e6b8ec8a26f8eeab1ae", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "a5ea6c237bf0f7a787141b148a70687047f3569938076a1850fd53cacb390b31", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "04cdfa9be83ce1341d063171e51ec7533fbee3c07c09bce03624228458245135", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "d30ea6dca7bec5e1e4d8aa3a14349b96535021c406519d2248d4f00511031fbd", "v": "{\n  \"score\": 3,\n  \"relevance\": 3,\n  \"factuality\": 3,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "0b5517770f8004c8df2e265f18ce0ee5612253aac9d18a01134c278dfd147d5c", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "e4e6d07385d43efc1009c19c0da3662e666beb87934780624c34ef79502583c5", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "2cc008f38b00c475ab34bf6b2a74a0757401a1cb36c00cdb0f34025fefc040b8", "v": "{\"score\": 4, \"relevance\": 4, \"factuality\": 4, \"completeness\": 3, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "eb5bfa18c81c7eda9ba211f092ef45716f488f5ab4ac686ff6c59e62b5465a3f", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "a0abe12bb46b6d2c11d6cb3a4cb6114281c70274dbf21160a7089ded48e183d9", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "5a914144202adcf32ca9952229384f23ae8d7bb8840fc8b2e7cbbdf5bc761fe2", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "bff808b1b0a7df2d343ca7c17422f764b566eebdf8f39f5ceabbca3b82d740a6", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 3\n}"}
+{"k": "88cfa7982bbe2c289738d0030af272545ae9b9997401e55c8d6bf7e440015a69", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "e2d2c89b532b05163b441d768c9f19ef85fcc4f7588040552f422ba6eabb0ed5", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "f7754b58a12e08c12abbdc30930ae684d43ea588f8b255b5e9a1ffe6fce209d5", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "22510d661c0921f794db1e628eefe3594cff05ecba6b1c9a5dc09c5717ef5120", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "3a8c589b995f1fe1396abf06bf5b0dab71dd85d17bc5de1b363b43eab4c70cf8", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "7f50b9440a29d47a59e9d12ead49530d4f5c433cfcf1ea58160cd873e1eec7da", "v": "{\"winner\": \"tie\"}"}
+{"k": "3213137eb9e537b8ee8fcf53c3ffe370038c6ce6c7c1817c06c5d1986a5c3113", "v": "{\"winner\": \"tie\"}"}
+{"k": "ba3dd204e8c5cb8d64b6999fc93cc7c67c55517ae2fbf58fb5e8aebe80355ea3", "v": "{\"winner\": \"tie\"}"}
+{"k": "c25654ad1837a324584c6cefce604758fbcdd5f85fe0ee1862e134803b1f11b7", "v": "{\n  \"winner\": \"A\"\n}"}
+{"k": "2f169017bcb2d1983b127fbd70786ee21cb0f82642d63b040ee659c7083cc539", "v": "{\"winner\": \"tie\"}"}
+{"k": "3662f73b93e8f8634545dc86a2ee53aad41ceedcc70c48d0598bc42a5c50b58a", "v": "{\"winner\": \"tie\"}"}
+{"k": "8832428704d831bbc100109f9464d98b1f2d6b7364c18ade37e952454702da35", "v": "{\"winner\": \"B\"}"}
+{"k": "7932bc575669f840db0f4f65cb1de114a45be5cccb0d520b7fadac9213d73536", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "0f4bedcd3dc7ec83f059f1b5375d1ffc9db7e7d51cdb89e77a73f765f3c8e257", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "00e1f370dcf8261315c09498fe9ef579fa72491ee9b8a79c8530513e38d03b5a", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "79728697348f474820b6792c05298247ce2190070a8e7330ce5aac9ba2db277f", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "7f0dfbf84bbadc1ab95492d499660136a9a10959ad9bb2d1c83b926a71e61009", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "b25021c898f3ed3c5a48f0841dc25132ed5f93d4c84be92498581a406dd3d711", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "7a0261d4dedf2ab8d82a08e87cb6adffff7d9dcdf40f2e6e2f35c965e9cd4fe0", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "f7c9c79fb2d572d30d71491715c16c4b62b17e09ab361c1969fc61586428a275", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "c96c722029db6519aa8593795d280a5d1962e11992199bd28bcbd2b8f138bf41", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "925c738e1256d1d4470e22141c8552e51faa734ce61cd50ee7ed66d6ee7a1034", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "da6390d43c181da903fca5db977171a4fc44c9ebc7747d72668020fa60c01721", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 1,\n  \"fluency\": 2\n}"}
+{"k": "b7723de1b45a8647920f691547fe5f94a5c858864ec0fae37a012d249b14c8ec", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 1,\n  \"fluency\": 2\n}"}
+{"k": "b64e873f2903919138d37bb615fcdb1bb4a546b7fa3f7c8f749dbd5d9fb69427", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "89b3f2d3be5cf78fba0d0a506bdd824a9d587a91746d7e8f168f96c17adfa6f8", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "e6b94abdda5d7bb7ae21c2ee03645c911d24bd7e739cd0f31d061515e6396963", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "f6ca9c1e32408c90feb5ace92f4710002636778e1c9ac87e4a682b2607ff8efd", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "bb5c5f7548788eda2a0ac8685d19560e74dce337bdf6a74a5316d5ae00e9c0bf", "v": "{\"winner\": \"tie\"}"}
+{"k": "babfd3cb3b175396b81dfc6515c8ece21aaa5aa2d525e6e300a2597c5eb7d26f", "v": "{\"winner\": \"tie\"}"}
+{"k": "7c23a9c2a7e485ab54f63d215c884f9b89e465ca35cf78ff918592992836b2fc", "v": "{\"winner\": \"tie\"}"}
+{"k": "3ecf6809fac6393c5d5640878d1d241efccab0bc69189a43d87cba47d9f5d387", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "c06f76ceeaecc056b8c6f301f50c9a3a729dbf5e4bd43f189b1b6e9a91178561", "v": "{\"winner\": \"B\"}"}
+{"k": "8190b5759154784b2b386ee505e09be98ca698a156ed4824a3c9f31c4ca29af2", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "0e09185e5db9e61c28bf2492d7598c0aa9620178e85528a3ca469af1fa8d92cc", "v": "{\"winner\": \"tie\"}"}
+{"k": "3dc4f795ba62bd09a8bbc31bbc4b6cda88c32d9fcc027c9967fe0d6014897545", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 5\n}"}
+{"k": "31b6c06c0cc28e9aeef9e98cf1bf00daab9dc286d5a1f6a8034557aa8ba1f945", "v": "{\n  \"score\": 2,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 5\n}"}
+{"k": "787d8521c3993c5f05828ede3afa175c3addc02c66b727f2677b25627e01d1ab", "v": "{\n  \"score\": 2,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "a401f691a41ec1b9d1e968007b264107b16f9b7a4a7ff505f2086166100d3997", "v": "{\n  \"score\": 4,\n  \"relevance\": 4,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "f1ec476afe6aca120ec368aeb2350b3c546f92b5d355c13beaed197a22f6a3a6", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "f82a4b0f30c585260478c848561c9a0065e677406fb182420a677f733f6ca9fb", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "056ba0fb23bf480bc7b8c17f885bb409bf09fc19e44067b97ab1c85e691309ab", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "2c5e2c4ed1e83e74814802e3dcae6254509eac80ee55e734d1a32a9bcac1650a", "v": "{\n  \"score\": 2,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "b59c7f835af5de0b78469c5ef336da0376eb9f265e9c1bb46b803bb4e78433b5", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "3925ea28f40b47acb20f1e1332dcd9fb8875c4ebf8d2187bede7ad51c9cd5967", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "15d02ec6d798e9acb1494ca31e8a1d28ec5e0ff557504b970404302de57dd945", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "3ddf5910816b05a3b700b61692489e403dac2fd9166bd838aad91298924e12ea", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "7996ea85c909ba134dbcfc655f212b70eda3bdce04e88f8b11afe3cb58659c55", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "60f0f6073c02627389a16a34c05cfe847babff083237b03d336b16b1a4edc2e6", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "32bfaf08dddfecaa92caf434abbc775e38dff0aaadaa43aafeef389747aeaddf", "v": "{\n  \"score\": 1,\n  \"relevance\": 1,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "962c0d169e96250cb7e6944e8370c0d5d98d6739768c4cf9772d1e08010c3125", "v": "{\"winner\": \"tie\"}"}
+{"k": "bfb5d7be4e3f411688c09f4e99f2171bca9196a20273b55988bdfc9067a52f40", "v": "{\"winner\": \"tie\"}"}
+{"k": "0fa3b2ae34550454d3e2c464212d670a850b70afd4790c02e9b4af593d185f11", "v": "{\"winner\": \"tie\"}"}
+{"k": "15249784ad1cfa0bd7d03c53ec0d9ae5c27d0c945c585f04f0c31e79287e4b00", "v": "{\"winner\": \"tie\"}"}
+{"k": "858c756f6f9629dc8c4401c34b8de56624b0dc31ec502cc2aa4679f876a3746f", "v": "{\"winner\": \"tie\"}"}
+{"k": "215b808fd689d58196ce1479899db77d7c40a1b7f3a8306e08137b04cb4ffe47", "v": "{\"winner\": \"tie\"}"}
+{"k": "c29b275fd3a376d1105c0fec1a8866dc0c3fbe9c7271534ef8845e5ec375a1da", "v": "{\"winner\": \"tie\"}"}
+{"k": "159a41de9940d0f86308321ca730766fbd0d53dcf2939d7ce511d92b6d9a4697", "v": "{\"winner\": \"tie\"}"}
+{"k": "75d1c188d56321eedbc9bf613fb0e41585aa698e8cc3cfecb92b1b6e5d1abc16", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "b6c7ea0d68801ca97e50647e738a2abb4e2aeed3921344bfdb544cfcf9ffb77b", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "70d9bfd927e1f444048911132c30c55bb04f0548b420215c3793142b5f8c0bd8", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "d1723f5aaeba40bb19c06a717d2262aa5b62741b372529195083209a737546a2", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "496760d1dffb88a968bf2a2a831cdfe08f5e2703726e3b8f416ce52563c18e9f", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "8a663f2e8494dbfae02b09b7bf83e32b175bf205be7c916edd2193bee457a709", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "4fa5075f4367237ab02f98af23ed6588c1a7cdfc1c99afaf794cc3bb9c954033", "v": "{\"score\": 4, \"relevance\": 5, \"factuality\": 5, \"completeness\": 4, \"coherence\": 4, \"fluency\": 4}"}
+{"k": "d888a4255f2e3cb89476de2f780bf758adb3d0328d683d45195439defd7062b9", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "5de0b788d76dc97a606d686da992dfdbfa5a81247f27ec1f34d5aa9ffd611a56", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "414edc8b13df98fb8e217f408967a90cba67c23dc2ad7ed2c908a243fac87023", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "fd28ce9b9576f40c3f2fbd73b5e8f9b5c9c0bf898c99f2595387992383d725fa", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "e79ff93267348d9d8f49eac36553225ab07cd932c2098911066f8fd55d80242a", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "e15ac333045c07aa400e0c82ab173b02d5be48a2269fd8e18d19736323321679", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "425b835a3c55492b04f73deb9283389389cbb51fdda7f2b33860030aa935f25a", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 2\n}"}
+{"k": "fa58766a9403a430300fd6f4626efafcd35edbd61427a3e856aaf49a698c1320", "v": "{\n  \"score\": 1,\n  \"relevance\": 2,\n  \"factuality\": 1,\n  \"completeness\": 1,\n  \"coherence\": 2,\n  \"fluency\": 3\n}"}
+{"k": "3683bfdc111bceedac9d5c794dde603b813826c90c90773985e0f64d12c73f76", "v": "{\"winner\": \"A\"}"}
+{"k": "c1ddca0677d25040bf2512b9a021587454805d24de7589a07df0b560eb40e19a", "v": "{\"winner\": \"tie\"}"}
+{"k": "323eb0b3295a0481d64c47e6882c06eab7aeef0841c7a45aaa69e051239bb2f7", "v": "{\"winner\": \"tie\"}"}
+{"k": "ca848e3420a8580ea8f4c3b293fa8f6e67c99817dadbc3701f171494b3fb0c4d", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "efa5655dfe223f64a37ed5717a491931e2261d7780e48cae5313d1df752bdafc", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "a4865a58b950328428d048ef457e8902cc2b1f3e5079400a34823709f174f1a5", "v": "{\"winner\": \"tie\"}"}
+{"k": "22a823d89b3e43b2ce7675f969ffa174ad78ed16ac8c1b28f62b478d76e04752", "v": "{\"winner\": \"tie\"}"}
+{"k": "0582afe5c6df8c896ca81896d9a3376d53e7c6c21f84c62fb53768b6b6835a52", "v": "{\"winner\": \"tie\"}"}
+{"k": "59df0d1df85c22792bee5047ed8f070304a582763f669543cfd814989aa9a77a", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "da90ba2cb67cad6e21060f1059688754ec3d952d29ec2e54ecaacae073b86303", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "6baa324aa5876c9b4d5eebc39fd98cabba473d7059488927f02e7c117e384a85", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 5\n}"}
+{"k": "bf81d42c2749f739bc9c955ee2b653eb7e2e198e8b47979e95210119b2d885ab", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "d7ed3d265389e10e5fe77b0615baffb75c7ba78b3618117bd105e09e71f4c4ab", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "3f8224f84035f949746c616337687184e289eb65847d98b3213cf96c33aac31d", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "74147160f5d177accb882ba251c3feb2d4d98456d269b76ec20a9ebf9a607b93", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "43913d01f16a6cdddc1e0067c65c21e4d871b0ddf2a46dd02f82c08c7e8e95f6", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 4\n}"}
+{"k": "f99f6238b05b2a8d05bc446d9bb5098cb7e33808b1011fd4279f1407708b5ac0", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "4848903cda090a0471ad5ff5c7353a756933b6cdca58e3e5c139a8f4665624de", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 4,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "d40480118b190bdcab68d6568ea0c37a704880adb20b345210dab2cd530c7776", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "83cf50129d34638e72778f01eeff76682a013940ab6040420ab66dffc4daf8ae", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 3,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "504974bd8451f975ec67be882827697cd9af8cd921c761d1737202525f5a7104", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "1e0a2055a0316ddf6271cfa175d22dd49c892c1b96b42b83aae7af6f38f978d2", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "4a8bbcaff3cd0ef4716d20d77ca3d932d06d0e1e889ba0f04bc6cef9856b74ef", "v": "{\n  \"score\": 3,\n  \"relevance\": 4,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "ae483605dd27a98d5e21434a2c740d45874187d14e5d3dce2ae05577e142ebe1", "v": "{\"winner\": \"tie\"}"}
+{"k": "a0b6b37436b1224c8937aa9866d26c3f9d28cf2601251615c87f2a77d6cc795e", "v": "{\"winner\": \"A\"}"}
+{"k": "df775a085f2ba5a51f221b8c6c20fc9c2964650422c7d25c09c8d537b3fcf62e", "v": "{\"winner\": \"tie\"}"}
+{"k": "7c5d200f078722379d3ee5d13405452afe9187fab7d384ff981bd87d43b78652", "v": "{\"winner\": \"tie\"}"}
+{"k": "9b6699ac89559e6a2fc7a9f0d5dca170e7f65de88f5196a0303f50b725de8ab9", "v": "{\"winner\": \"tie\"}"}
+{"k": "98557d786f1b724cfb519c53fa2868787a0d8b0ac8890f389172c4955c80e818", "v": "{\"winner\": \"tie\"}"}
+{"k": "d584aa55b91cc149a07305cab347b5ddb22020c297d05403ec8dcc319503ece9", "v": "{\"winner\": \"tie\"}"}
+{"k": "7f436bb2fb718bbefc362004595b7f6abf7acb23f9762fb4d046e9c115f2f64a", "v": "{\"winner\": \"tie\"}"}
+{"k": "ebf0b3d20a8d58609ecc1906f76505e8c34a61a9b73373f9780faa8f71fd47c1", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "f10e0a2978e1c0f4dee06345b47851d9915e987777422f36783318a6f137f407", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "ed471db45db002c80f04d1493b195b09ed667a7fbeb024e2e2c3e07528024a27", "v": "{\n  \"score\": 2,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "5ddc028152bbf6d09a7c06b87bcb5103fe1ca3b7626174a2f27138fd4f10843d", "v": "{\"score\": 5, \"relevance\": 5, \"factuality\": 5, \"completeness\": 5, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "54e2496caa3b66c886ad59da633d6a3f73b9b843226cf12975e2ee04a31a1a4f", "v": "{\n  \"score\": 2,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "bb85383525b7cbc9a44d6ce49ba732716400a8ae7bae9e6138cc38a0beafd2a8", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 4\n}"}
+{"k": "83f0c3030dbc24c4e0891c2eb92c95b2a9725d9c11f3a99060bd7eb702aebb29", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "4cde4eff315bbc25852fbbf5814e4176aafb52a8611a20980af15c71957d9a27", "v": "{\n  \"score\": 1,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "49c0840b78a351ed32790dbcea713a6e6354aa3ce632f989962344d9cc037c49", "v": "{\n  \"score\": 2,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "df70045ef7d0464f1dca93177abed8f812ab1821a42fb02836af9535bf048c97", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "ec33ef30d739de85e591af77a232148cc9ae4a5fd1da967c166572ca20e6e697", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "5fffc034fc7e0c9a8a05f8547bd85b202a0b8862c83d2415208af0fca6b6ca79", "v": "{\n  \"score\": 2,\n  \"relevance\": 4,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 5\n}"}
+{"k": "0bd50e98cd95774dbdc3fe7b7ee8e220474fc2bede32af5921282ce912faa938", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "773975695ca1815b909ff864a224a544902a9a71da7fc82d902c3eec82196cc2", "v": "{\n  \"score\": 2,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 2,\n  \"fluency\": 4\n}"}
+{"k": "4687baddc74cf333b238192967cd9012079467cdb5ebac45228798f259b7e0f1", "v": "{\"score\": 2, \"relevance\": 3, \"factuality\": 1, \"completeness\": 2, \"coherence\": 2, \"fluency\": 3}"}
+{"k": "5d76fff14dcf166acf95fa3d0e6ccf07141c3662c3c036e5e3565217e313daf3", "v": "{\"winner\": \"tie\"}"}
+{"k": "2414f53fc944ba5699498c213193ccffa4f772f22dbb8599b26de2087e75f671", "v": "{\"winner\": \"tie\"}"}
+{"k": "77472bb1de9aad58f01907fd9f1da63feb5d25ffe5806b3e878a3c54a4b7587b", "v": "{\"winner\": \"tie\"}"}
+{"k": "0d8f8cad61664f9c1247d835e219aa85f3304567383cc9abbba25fb6d879d7d4", "v": "{\"winner\": \"tie\"}"}
+{"k": "8f519c13e3be3753cd8bdcf79750cd2dec083802944a1cf9f1e2c7fdebcfa626", "v": "{\"winner\": \"tie\"}"}
+{"k": "21d5d866ea00806173948e80340c8ac807fd03d0abba4c7e8e47dd908ba94f84", "v": "{\"winner\": \"tie\"}"}
+{"k": "22896d68276f2837e0da966ab796c4df1a2c7b8478749f9a43f1d45562048cfe", "v": "{\"winner\": \"tie\"}"}
+{"k": "f7a032f0d767f85d662d65d983d2d20ffbe3758524f67c42e2807ca5e3669ee4", "v": "{\"winner\": \"tie\"}"}
+{"k": "42f9a9b7d3c04c4e24ac8143a2304ffc66679af04dced8b5c8c6d28df2634615", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "018880d1d98dbea21c86350bb84cb88a4d0a6fe2a5372419adff3a0eeb9bd9ca", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "7d08d57c7d8677466f7d091b9a7947e64aba135fda220979e59cb5b517b985c3", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "052703509b676f8027fdad4d5d1abe84a3ab9e8054b634c9ce2ccff3a37f9733", "v": "{\n  \"score\": 4,\n  \"relevance\": 5,\n  \"factuality\": 4,\n  \"completeness\": 5,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "c4a214cf980af5f5a5bf7dfa694419d1cd72e9c11c4f1dc838e0ae7ad78dc57a", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "e05c4bb79b3de999aeb32203a7980912c4113effc0c73fdcfa76cbcf7e3671d3", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "a6bf1bc1ba83417963a067a65e9d2fbf1fc2bb49d6baa43b0d7233eedb1b8035", "v": "{\"score\": 5, \"relevance\": 5, \"factuality\": 5, \"completeness\": 5, \"coherence\": 5, \"fluency\": 5}"}
+{"k": "0151e4135fac0ef530f7ed58698b8a4345eceb735b60c895c5bd11ae8fd8757d", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "84f646a647a678638e9146f51ef18d406f4103d9fea17c6cb0fb1859f9c649a8", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "61e2277ae2ed180dc02aba75f493713e98fe7f7988839e5c05559539415a1700", "v": "{\n  \"score\": 3,\n  \"relevance\": 3,\n  \"factuality\": 2,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "f91dd949bc42c1923ab93b8e4f94009c9db155fcbfec4ccd9c8e9d12ebdd8473", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "bc7dbd7bc07d09b8823a452656e387c81d7a06e1f0d1e6205d773e0a4d096d0b", "v": "{\n  \"score\": 1,\n  \"relevance\": 3,\n  \"factuality\": 1,\n  \"completeness\": 2,\n  \"coherence\": 3,\n  \"fluency\": 4\n}"}
+{"k": "d467e17378e02a77a6c92fa9b350c009bc39d7d5fd1fb311f46ac40d270b4d23", "v": "{\n  \"score\": 5,\n  \"relevance\": 5,\n  \"factuality\": 5,\n  \"completeness\": 5,\n  \"coherence\": 5,\n  \"fluency\": 5\n}"}
+{"k": "84b838341b5436f25c877244d2b5091232cd10550fa008e911ccc617aef21d9d", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 4,\n  \"fluency\": 4\n}"}
+{"k": "15134241a6468096d80b47b882da08168d5084b661a145dac5671896519e39ba", "v": "{\n  \"score\": 1,\n  \"relevance\": 5,\n  \"factuality\": 1,\n  \"completeness\": 3,\n  \"coherence\": 3,\n  \"fluency\": 3\n}"}
+{"k": "0a31b9d300c759e91a2b9395dd608485bae8dcd1c1c1de22863c596c343cba63", "v": "{\n  \"winner\": \"B\"\n}"}
+{"k": "f63d06b07761f1d2fc53c48df1fc3b95d0f67109d2e9cd6a2c35fe0da700d12b", "v": "{\"winner\": \"A\"}"}
+{"k": "de6b15e8f4a184bf33ebe18b3a78d267684661610d5ba9c7f1b95f2736c33db8", "v": "{\"winner\": \"tie\"}"}
+{"k": "4a6ac4e9f0e44434b3b11e94ac55c96e7540843337439e0adc461346fb0539cf", "v": "{\"winner\": \"tie\"}"}
+{"k": "36e7a7d3867b9e9b05eb749af6d5c34e2b1022f741cc5ec98ada25becb996a4e", "v": "{\"winner\": \"tie\"}"}
+{"k": "f878f0fb92b91f08dfdd9bef09d45602cdf3d2ddae9515b81e0c02d095a6039c", "v": "{\n  \"winner\": \"tie\"\n}"}
+{"k": "e8c8b2cb048234fc3ebe62d3addade286f8fbbdf73fd05dff279b87b7e96f2bf", "v": "{\"winner\": \"tie\"}"}
+{"k": "eb085018fa9290210cc7dc89758677f26942a6b38c37ac64b9d09c008aaf2150", "v": "{\"winner\": \"tie\"}"}

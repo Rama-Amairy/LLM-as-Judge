@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from judges import ROOT, GENERATION, Cache, make_judge, validate_model
+from judges import ROOT, Cache, generation, make_judge, validate_model
 
 SOURCE = "QCRI/ArabicCulturalQA"
 REVISION = "f0fe5d736f4e3a49d454f3ccfacc42d26200484f"
@@ -65,13 +65,16 @@ def build_pairs(refs):
     return pd.DataFrame(rows)
 
 
-def arguments(rubric=False):
+def arguments(rubric=False, analyze_only=False):
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=1, help="First N matched questions (1 to 20)")
     ap.add_argument("--out", type=Path, help="Independent run directory with its own cache")
     ap.add_argument("--judges", type=Path, default=ROOT / "config/judges.json")
-    ap.add_argument("--only", default="gemini")
-    ap.add_argument("--dry-run", action="store_true", help="Validate without writing or contacting Google")
+    ap.add_argument("--only", default="gemini", help="Judge name in the config: gemini or cohere")
+    ap.add_argument("--dry-run", action="store_true", help="Validate without writing or contacting the API")
+    if rubric or analyze_only:
+        ap.add_argument("--analyze-only", action="store_true",
+                        help="Rebuild tables and Arabic summary from a completed run offline")
     if rubric:
         ap.add_argument("--with-distractors", action="store_true",
                         help="Include MCQ alternatives and compare B0 with B1 after data review")
@@ -85,12 +88,22 @@ def arguments(rubric=False):
     return args
 
 
+def results_dir(cfg):
+    """Gemini keeps the original folder. Every other judge gets its own."""
+    return RESULTS if cfg["name"] == "gemini" else RESULTS / cfg["name"]
+
+
+def run_settings(args, task, rows, prompts):
+    out = args.out or results_dir(args.cfg) / f"{task}_n{args.n}"
+    settings = dict(dataset=SOURCE, revision=REVISION, split="test", task=task,
+                    judge=args.cfg, generation=generation(args.cfg["model"]), n=args.n, sample=rows,
+                    prompts_sha256=hashlib.sha256(json.dumps(prompts).encode()).hexdigest())
+    return out, settings
+
+
 def start_run(args, task, rows, prompts):
     """Keep output sizes separate, reusing identical calls across default runs."""
-    out = args.out or RESULTS / f"{task}_n{args.n}"
-    settings = dict(dataset=SOURCE, revision=REVISION, split="test", task=task,
-                    judge=args.cfg, generation=GENERATION, n=args.n, sample=rows,
-                    prompts_sha256=hashlib.sha256(json.dumps(prompts).encode()).hexdigest())
+    out, settings = run_settings(args, task, rows, prompts)
     manifest = out / "run.json"
     if manifest.exists():
         if json.loads(manifest.read_text(encoding="utf-8")) != settings:
@@ -100,4 +113,4 @@ def start_run(args, task, rows, prompts):
     judge = make_judge(args.cfg)
     out.mkdir(parents=True, exist_ok=True)
     manifest.write_text(json.dumps(settings, ensure_ascii=False, indent=2), encoding="utf-8")
-    return out, judge, Cache((args.out or RESULTS) / "cache.jsonl")
+    return out, judge, Cache((args.out or results_dir(args.cfg)) / "cache.jsonl")
